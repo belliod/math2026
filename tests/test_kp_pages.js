@@ -35,7 +35,7 @@ try {
   const log2 = execFileSync(process.execPath, [path.join(ROOT, 'scripts/gen-kp-pages.mjs'), '--out', OUT + '-b'], { encoding: 'utf8' });
 
   test('知识点页数等于 topics 条数', () => {
-    const files = fs.readdirSync(path.join(OUT, 'kp')).filter((f) => /^[a-z]{3}_[a-z0-9]+\.html$/.test(f));
+    const files = fs.readdirSync(path.join(OUT, 'kp')).filter((f) => /^[a-z]{3,4}_[a-z0-9]+\.html$/.test(f));
     assert.equal(files.length, topics.length);
     for (const t of topics) assert.ok(fs.existsSync(path.join(OUT, 'kp', t.id + '.html')), t.id);
     assert.match(log, new RegExp('知识点页：' + topics.length));
