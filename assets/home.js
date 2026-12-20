@@ -8,7 +8,7 @@
   var CN = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
   var subjectParam = new URLSearchParams(location.search).get('subject');
   var subject = subjectParam === 'english' || subjectParam === 'physics' || subjectParam === 'chinese' || subjectParam === 'science' || subjectParam === 'morality' || subjectParam === 'history' || subjectParam === 'geography' || subjectParam === 'biology' || subjectParam === 'chemistry' ? subjectParam : 'math';
-  var PREFIX = { math: 'cnm_', english: 'cne_', physics: 'cnp_', chinese: 'cnc_', science: 'cns_', morality: 'cnd_', history: 'cnh_', geography: 'cng_', biology: 'cnb_', chemistry: 'cnk_' };
+  var PREFIX = { math: 'cnm_', english: 'cne_', physics: 'cnp_', chinese: 'cnc_', science: 'cns_', morality: 'cnd_', history: 'cnh_', geography: 'cng_', biology: 'cnb_', chemistry: 'cnk_', politics: 'cnz_', ai_literacy: 'cna_', coding: 'cnpr_' };
   var STD_PREFIX = { math: 'cms-', english: 'ces-', physics: 'cps-', chinese: 'ccs-', science: 'css-', morality: 'cds-', history: 'chs-', geography: 'cgs-', biology: 'cbs-', chemistry: 'cks-' };
 
   function withSubject(href) {
@@ -302,6 +302,9 @@
       if (id.indexOf('cng_') === 0) return 'geography';
       if (id.indexOf('cnb_') === 0) return 'biology';
       if (id.indexOf('cnk_') === 0) return 'chemistry';
+      if (id.indexOf('cnz_') === 0) return 'politics';
+      if (id.indexOf('cna_') === 0) return 'ai_literacy';
+      if (id.indexOf('cnpr_') === 0) return 'coding';
       return 'math';
     }
     function subjectOfStd(id) {

@@ -291,6 +291,9 @@
     if (id.indexOf('cng_') === 0) return 'geography';
     if (id.indexOf('cnb_') === 0) return 'biology';
     if (id.indexOf('cnk_') === 0) return 'chemistry';
+    if (id.indexOf('cnz_') === 0) return 'politics';
+    if (id.indexOf('cna_') === 0) return 'ai_literacy';
+    if (id.indexOf('cnpr_') === 0) return 'coding';
     return 'math';
   }
 

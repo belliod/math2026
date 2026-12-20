@@ -622,6 +622,9 @@
     if (String(topic.id || '').indexOf('cng_') === 0) return 'geography';
     if (String(topic.id || '').indexOf('cnb_') === 0) return 'biology';
     if (String(topic.id || '').indexOf('cnk_') === 0) return 'chemistry';
+    if (String(topic.id || '').indexOf('cnz_') === 0) return 'politics';
+    if (String(topic.id || '').indexOf('cna_') === 0) return 'ai_literacy';
+    if (String(topic.id || '').indexOf('cnpr_') === 0) return 'coding';
     return 'math';
   }
 

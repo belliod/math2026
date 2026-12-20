@@ -18,7 +18,7 @@
   }
   function subjectOfId(id) {
     id = String(id || '');
-    return id.indexOf('cne_') === 0 ? 'english' : id.indexOf('cnp_') === 0 ? 'physics' : id.indexOf('cnc_') === 0 ? 'chinese' : id.indexOf('cns_') === 0 ? 'science' : id.indexOf('cnd_') === 0 ? 'morality' : id.indexOf('cnh_') === 0 ? 'history' : id.indexOf('cng_') === 0 ? 'geography' : id.indexOf('cnb_') === 0 ? 'biology' : id.indexOf('cnk_') === 0 ? 'chemistry' : 'math';
+    return id.indexOf('cne_') === 0 ? 'english' : id.indexOf('cnp_') === 0 ? 'physics' : id.indexOf('cnc_') === 0 ? 'chinese' : id.indexOf('cns_') === 0 ? 'science' : id.indexOf('cnd_') === 0 ? 'morality' : id.indexOf('cnh_') === 0 ? 'history' : id.indexOf('cng_') === 0 ? 'geography' : id.indexOf('cnb_') === 0 ? 'biology' : id.indexOf('cnk_') === 0 ? 'chemistry' : id.indexOf('cnz_') === 0 ? 'politics' : id.indexOf('cna_') === 0 ? 'ai_literacy' : id.indexOf('cnpr_') === 0 ? 'coding' : 'math';
   }
   function exploreHref(id) {
     var sub = subjectOfId(id);
