@@ -9,7 +9,7 @@ const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = fs.mkdtempSync(path.join(os.tmpdir(), 'kp-test-'));
-const ORIGIN = 'https://math.pansgo.com';
+const ORIGIN = process.env.SITE_ORIGIN || 'https://math.jttnas.eu.org';
 let passed = 0;
 
 function test(name, fn) {
@@ -21,13 +21,14 @@ function test(name, fn) {
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
 const page = (id) => fs.readFileSync(path.join(OUT, 'kp', id + '.html'), 'utf8');
-const subjectOf = (t) => t.subject || 'math';
+const SUBJECTS = ['math', 'chinese', 'science', 'morality', 'history', 'geography', 'biology', 'chemistry', 'english', 'physics', 'politics', 'ai_literacy', 'coding'];
+/* 与生成器一致：学科不在名单里的知识点归到数学。 */
+const subjectOf = (t) => (SUBJECTS.includes(t.subject) ? t.subject : 'math');
 
 const topics = readJson('data/topics.json');
 const deps = readJson('data/dependencies.json');
 const questions = readJson('data/questions.json');
 const byId = new Map(topics.map((t) => [t.id, t]));
-const SUBJECTS = ['math', 'chinese', 'science', 'morality', 'history', 'geography', 'biology', 'chemistry', 'english', 'physics'];
 
 let log;
 try {
@@ -41,7 +42,7 @@ try {
     assert.match(log, new RegExp('知识点页：' + topics.length));
   });
 
-  test('总索引与 10 个学科索引页', () => {
+  test('总索引与各学科索引页', () => {
     assert.ok(fs.existsSync(path.join(OUT, 'kp/index.html')));
     for (const s of SUBJECTS) assert.ok(fs.existsSync(path.join(OUT, 'kp', s + '.html')), s);
     const index = fs.readFileSync(path.join(OUT, 'kp/index.html'), 'utf8');
@@ -50,7 +51,7 @@ try {
       assert.ok(index.includes(`href="/kp/${s}"`), s);
       assert.ok(index.includes(`${n} 个知识点`), s + ' 数量');
       const sp = fs.readFileSync(path.join(OUT, 'kp', s + '.html'), 'utf8');
-      const links = sp.match(/<a href="\/kp\/[a-z]{3}_[a-z0-9]+">/g) || [];
+      const links = sp.match(/<a href="\/kp\/[a-z]{3,4}_[a-z0-9]+">/g) || [];
       assert.equal(links.length, n, s + ' 学科页链接数');
     }
   });
@@ -76,6 +77,17 @@ try {
       const deep = s === 'math' ? `/diagnose/?target=${t.id}` : `/diagnose/?subject=${s}&amp;target=${t.id}`;
       assert.ok(html.includes(`href="${deep}"`), '诊断深链 ' + deep);
       assert.match(html, /<title>[^<]+｜[^<]*知识点讲解与自测 - 中小学知识图谱<\/title>/);
+    }
+  });
+
+  test('未接入站内诊断的学科不给诊断入口', () => {
+    const DIAGNOSE_SUBJECTS = ['math', 'chinese', 'science', 'morality', 'history', 'geography', 'biology', 'chemistry', 'english', 'physics'];
+    for (const s of SUBJECTS.filter((x) => !DIAGNOSE_SUBJECTS.includes(x))) {
+      const t = topics.find((x) => subjectOf(x) === s);
+      assert.ok(t, s + ' 没有知识点');
+      const html = page(t.id);
+      assert.ok(!html.includes('开始诊断自测'), s + ' 不应有诊断按钮');
+      assert.ok(html.includes('站内诊断暂未接入该学科'), s + ' 应有说明');
     }
   });
 

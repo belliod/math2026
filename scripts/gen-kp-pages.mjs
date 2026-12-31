@@ -8,7 +8,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const ORIGIN = 'https://math.pansgo.com';
+/* 站点正式域名：可用环境变量 SITE_ORIGIN 覆盖（本地预览或换域名时用）。 */
+const ORIGIN = process.env.SITE_ORIGIN || 'https://math.jttnas.eu.org';
 const SITE_TITLE = '中小学知识图谱';
 const OG_IMAGE = ORIGIN + '/assets/og-cover.jpg';
 
@@ -16,8 +17,14 @@ const OG_IMAGE = ORIGIN + '/assets/og-cover.jpg';
 const SUBJECTS = [
   ['math', '数学'], ['chinese', '语文'], ['science', '科学'], ['morality', '道德与法治'],
   ['history', '历史'], ['geography', '地理'], ['biology', '生物'], ['chemistry', '化学'],
-  ['english', '英语'], ['physics', '物理']
+  ['english', '英语'], ['physics', '物理'],
+  ['politics', '思想政治'], ['ai_literacy', '人工智能素养'], ['coding', '编程']
 ];
+/* 站内诊断（/diagnose/）已接入的学科；其余学科只出讲解页，不给诊断入口，避免死链。 */
+const DIAGNOSE_SUBJECTS = new Set([
+  'math', 'chinese', 'science', 'morality', 'history', 'geography',
+  'biology', 'chemistry', 'english', 'physics'
+]);
 const SUBJECT_NAME = Object.fromEntries(SUBJECTS);
 const NUM_ZH = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
 const SEMESTER_ORDER = { '上': 0, '下': 1, '全': 2 };
@@ -121,8 +128,8 @@ function pageShell({ title, description, canonical, ogType, subject, body }) {
       <a class="nav-link" href="/diagnose/">诊断</a>
       <a class="nav-link" href="/children/">档案</a>
       <a class="nav-link" href="/wrongbook/">错题本</a>
-      <a class="nav-link" href="/goods/">学习好物</a>
       <a class="nav-link active" href="/kp/" aria-current="page">知识点索引</a>
+      <a class="nav-link" href="https://github.com/belliod/math2026" target="_blank" rel="noopener noreferrer">关于</a>
     </div>
   </nav>
 </header>
@@ -194,13 +201,21 @@ function topicPage(t, ctx) {
   }
 
   const n = ctx.qcount.get(t.id) || 0;
+  const canDiagnose = DIAGNOSE_SUBJECTS.has(subject);
   const diag = subject === 'math'
     ? `/diagnose/?target=${t.id}`
     : `/diagnose/?subject=${subject}&target=${t.id}`;
-  const practice = n > 0
-    ? `本站共有 ${n} 道「${esc(t.name)}」的配套题。`
-    : `「${esc(t.name)}」暂无题库配套题，可直接进入诊断，系统会沿先修关系为你出题。`;
-  sections.push(`<section class="kp-sec"><h2>配套练习</h2><p>${practice}</p><p><a class="btn btn-lg" href="${esc(diag)}">开始诊断自测</a></p></section>`);
+  const practice = canDiagnose
+    ? (n > 0
+      ? `本站共有 ${n} 道「${esc(t.name)}」的配套题。`
+      : `「${esc(t.name)}」暂无题库配套题，可直接进入诊断，系统会沿先修关系为你出题。`)
+    : (n > 0
+      ? `题库里有 ${n} 道「${esc(t.name)}」的配套题；站内诊断暂未接入该学科，可先按本页的讲解与掌握标准自测。`
+      : `「${esc(t.name)}」暂无题库配套题；站内诊断暂未接入该学科，可先按本页的讲解与掌握标准自测。`);
+  const diagBtn = canDiagnose
+    ? `<p><a class="btn btn-lg" href="${esc(diag)}">开始诊断自测</a></p>`
+    : '';
+  sections.push(`<section class="kp-sec"><h2>配套练习</h2><p>${practice}</p>${diagBtn}</section>`);
 
   const body = `${breadcrumb([
     { text: '首页', href: '/' }, { text: '知识点索引', href: '/kp/' },

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://math.jttnas.eu.org/sitemap.xml
