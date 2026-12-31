@@ -5974,6 +5974,357 @@
     ]
   },
   {
+    "id": "cnm_p185",
+    "name": "比的意义",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "conceptual",
+    "description": "理解比表示两个数相除的关系，比的前项除以后项叫做比值。",
+    "mastery_criteria": [
+      "能说出比的前项除以后项是比值",
+      "能求一个简单的比的比值"
+    ],
+    "diagnostic_question": {
+      "question": "比的前项除以后项，得到的叫什么？",
+      "answer": "比值"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p186",
+    "name": "化简比",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "procedural",
+    "description": "会把比化成最简整数比，前项和后项同时除以最大公因数。",
+    "mastery_criteria": [
+      "能求出前项和后项的最大公因数",
+      "能写出最简整数比的前项"
+    ],
+    "diagnostic_question": {
+      "question": "比 12：8 化成最简整数比后，前项是多少？",
+      "answer": "3"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p187",
+    "name": "按比分配",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "application",
+    "description": "会把一个总量按给定的比分成若干份。",
+    "mastery_criteria": [
+      "能求出每一份是多少",
+      "能按比算出各部分"
+    ],
+    "diagnostic_question": {
+      "question": "把 30 按 2：3 分成两份，与 2 对应的那一份是多少？",
+      "answer": "12"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p210",
+    "name": "比例的意义和基本性质",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "conceptual",
+    "description": "知道表示两个比相等的式子叫做比例，比例的两项外项之积等于两项内项之积。",
+    "mastery_criteria": [
+      "能说出比例的两项外项之积等于两项内项之积",
+      "能判断两个比能不能组成比例"
+    ],
+    "diagnostic_question": {
+      "question": "比例的两项外项之积与两项内项之积怎样？",
+      "answer": "等于两项内项之积"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p211",
+    "name": "解比例",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "procedural",
+    "description": "会根据比例的基本性质求比例里的未知项。",
+    "mastery_criteria": [
+      "能把外项之积等于内项之积写成等式",
+      "能求出未知项"
+    ],
+    "diagnostic_question": {
+      "question": "2：3＝8：x。x 是多少？",
+      "answer": "12"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      },
+      {
+        "id": "cms-2022:3.NA.05",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p212",
+    "name": "比例尺",
+    "domain": "图形与几何",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "application",
+    "description": "知道比例尺是图上距离与实际距离的比，能进行简单的换算。",
+    "mastery_criteria": [
+      "能说出比例尺是图上距离与实际距离的比",
+      "能由图上距离求实际距离"
+    ],
+    "diagnostic_question": {
+      "question": "比例尺是什么？",
+      "answer": "图上距离与实际距离的比"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.GG.10",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      },
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p249",
+    "name": "图形的放大与缩小",
+    "domain": "图形与几何",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "procedural",
+    "description": "会按给定的比把简单图形放大或缩小，知道对应边成比例、对应角相等。",
+    "mastery_criteria": [
+      "能按给定的比算出放大或缩小后的边长",
+      "知道放大或缩小后图形的形状不变"
+    ],
+    "diagnostic_question": {
+      "question": "把边长 2 厘米的正方形按 1:3 放大，新正方形边长是多少厘米？",
+      "answer": "6"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.GG.04",
+        "confidence": "inferred",
+        "note": "人教版六下新版第1单元「比和比例关系」对应，依据流出对比目录归位，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p213",
+    "name": "正比例",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "conceptual",
+    "description": "认识成正比例的量：一种量扩大几倍，另一种量也扩大几倍，比值一定。",
+    "mastery_criteria": [
+      "能说出成正比例的两种量比值一定",
+      "能用比值求另一个量"
+    ],
+    "diagnostic_question": {
+      "question": "成正比例的两种量有什么特征？",
+      "answer": "比值一定"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.09",
+        "confidence": "inferred",
+        "note": "课标转写作「成正比的量」，是否为「成正比例的量」尚未与 PDF 核对，待核。（已归入人教版六下新版第1单元「比和比例关系」，待原书核对。）"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p214",
+    "name": "反比例",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "conceptual",
+    "description": "认识成反比例的量：一种量扩大几倍，另一种量反而缩小到几分之一，乘积一定。",
+    "mastery_criteria": [
+      "能说出成反比例的两种量乘积一定",
+      "能用乘积求另一个量"
+    ],
+    "diagnostic_question": {
+      "question": "成反比例的两种量有什么特征？",
+      "answer": "乘积一定"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.09",
+        "confidence": "inferred",
+        "note": "反比例与正比例写在同一主题附近，转写条款只明确写了成正比，待核。（已归入人教版六下新版第1单元「比和比例关系」，待原书核对。）"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p215",
+    "name": "用比例解决实际问题",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 比和比例关系",
+    "type": "application",
+    "description": "能用正比例或反比例的关系列出比例，解决简单的实际问题。",
+    "mastery_criteria": [
+      "能判断两种量成正比例还是反比例",
+      "能列出比例并求出未知数"
+    ],
+    "diagnostic_question": {
+      "question": "3 本同样的笔记本 12 元，5 本多少元？",
+      "answer": "20"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.08",
+        "confidence": "exact",
+        "note": "人教版六下新版第1单元「比和比例关系」，目录依据资源站对比表，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p304",
+    "name": "有趣的平衡",
+    "domain": "综合与实践",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 综合与实践 有趣的平衡",
+    "type": "modeling",
+    "description": "结合等臂刻度竹竿的平衡实验，探索「左边的棋子数×刻度数＝右边的棋子数×刻度数」的数量关系，体会当乘积一定时，棋子数（或质量）与刻度数（距离）成反比例关系，并能据此求平衡时的未知量。",
+    "mastery_criteria": [
+      "能根据平衡条件「左边棋子数×刻度数＝右边棋子数×刻度数」判断是否平衡或求未知量",
+      "能理解乘积一定时距离与棋子数成反比例关系，并迁移解决组合挂放平衡问题"
+    ],
+    "diagnostic_question": {
+      "question": "在一根等臂刻度竹竿上，左边刻度 4 处挂了 3 个相同的棋子。要在右边刻度 2 处挂几个相同的棋子，竹竿才能保持平衡？",
+      "answer": "6"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.09",
+        "confidence": "inferred",
+        "note": "人教版六下新版综合与实践「有趣的平衡」（依据资源站新旧对比目录新建，待原书核对），以比例与反比例规律对应。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p305",
+    "name": "校园平面图",
+    "domain": "综合与实践",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 综合与实践 校园平面图",
+    "type": "application",
+    "description": "综合运用比例尺与用方向、距离确定位置的方法，读懂校园平面图中的建筑位置与实际距离，并能根据校园实际尺寸与图纸大小选择合适的比例尺计算图上距离、规划绘制方案。",
+    "mastery_criteria": [
+      "能结合比例尺与方向、距离读懂校园平面图，准确换算图上距离与实际距离",
+      "能根据校园实际长宽与纸张尺寸选择恰当比例尺，避免图画超出纸面或过小不清"
+    ],
+    "diagnostic_question": {
+      "question": "一幅校园平面图的比例尺是 1:1000。量得校门口到教学楼的图上距离是 6 厘米，它们之间的实际距离是多少米？",
+      "answer": "60"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.GG.10",
+        "confidence": "inferred",
+        "note": "人教版六下新版综合与实践「校园平面图」（依据资源站新旧对比目录新建，待原书核对），对应比例尺应用。"
+      },
+      {
+        "id": "cms-2022:3.GG.08",
+        "confidence": "inferred",
+        "note": "校园平面图中结合方向和距离确定建筑位置，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p199",
+    "name": "扇形统计图",
+    "domain": "统计与概率",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第2单元 扇形统计图",
+    "type": "procedural",
+    "description": "认识扇形统计图，能看出各部分占总数的多少。",
+    "mastery_criteria": [
+      "能说出扇形统计图表示部分占总数的多少",
+      "能根据百分数算出某一部分的数量"
+    ],
+    "diagnostic_question": {
+      "question": "扇形统计图适合看什么？",
+      "answer": "各部分占总数的多少"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.SP.02",
+        "confidence": "inferred",
+        "note": "转写里「会用」只明确点了条形统计图和折线统计图，扇形统计图是否另有分句待核；已归入人教版六下新版第2单元「扇形统计图」，待原书核对。"
+      }
+    ]
+  },
+  {
     "id": "cnm_p206",
     "name": "圆柱的认识",
     "domain": "图形与几何",
@@ -5994,7 +6345,8 @@
     "standards": [
       {
         "id": "cms-2022:3.GG.05",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "人教版六下新版第3单元「圆柱与圆锥」，目录依据资源站对比表，待原书核对。"
       }
     ]
   },
@@ -6019,7 +6371,8 @@
     "standards": [
       {
         "id": "cms-2022:3.GG.05",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "人教版六下新版第3单元「圆柱与圆锥」，目录依据资源站对比表，待原书核对。"
       }
     ]
   },
@@ -6044,7 +6397,8 @@
     "standards": [
       {
         "id": "cms-2022:3.GG.05",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "人教版六下新版第3单元「圆柱与圆锥」，目录依据资源站对比表，待原书核对。"
       }
     ]
   },
@@ -6070,7 +6424,7 @@
       {
         "id": "cms-2022:3.GG.05",
         "confidence": "exact",
-        "note": "现行六下第3单元「圆锥的认识」；新版六下未出，按 dzkbw xs6x_new 小节补点。"
+        "note": "人教版六下新版第3单元「圆柱与圆锥」，目录依据资源站对比表，待原书核对。"
       }
     ]
   },
@@ -6095,294 +6449,60 @@
     "standards": [
       {
         "id": "cms-2022:3.GG.05",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "人教版六下新版第3单元「圆柱与圆锥」，目录依据资源站对比表，待原书核对。"
       }
     ]
   },
   {
-    "id": "cnm_p185",
-    "name": "比的意义",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "conceptual",
-    "description": "理解比表示两个数相除的关系，比的前项除以后项叫做比值。",
-    "mastery_criteria": [
-      "能说出比的前项除以后项是比值",
-      "能求一个简单的比的比值"
-    ],
-    "diagnostic_question": {
-      "question": "比的前项除以后项，得到的叫什么？",
-      "answer": "比值"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p186",
-    "name": "化简比",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "procedural",
-    "description": "会把比化成最简整数比，前项和后项同时除以最大公因数。",
-    "mastery_criteria": [
-      "能求出前项和后项的最大公因数",
-      "能写出最简整数比的前项"
-    ],
-    "diagnostic_question": {
-      "question": "比 12：8 化成最简整数比后，前项是多少？",
-      "answer": "3"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p187",
-    "name": "按比分配",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "application",
-    "description": "会把一个总量按给定的比分成若干份。",
-    "mastery_criteria": [
-      "能求出每一份是多少",
-      "能按比算出各部分"
-    ],
-    "diagnostic_question": {
-      "question": "把 30 按 2：3 分成两份，与 2 对应的那一份是多少？",
-      "answer": "12"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p210",
-    "name": "比例的意义和基本性质",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "conceptual",
-    "description": "知道表示两个比相等的式子叫做比例，比例的两项外项之积等于两项内项之积。",
-    "mastery_criteria": [
-      "能说出比例的两项外项之积等于两项内项之积",
-      "能判断两个比能不能组成比例"
-    ],
-    "diagnostic_question": {
-      "question": "比例的两项外项之积与两项内项之积怎样？",
-      "answer": "等于两项内项之积"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p211",
-    "name": "解比例",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "procedural",
-    "description": "会根据比例的基本性质求比例里的未知项。",
-    "mastery_criteria": [
-      "能把外项之积等于内项之积写成等式",
-      "能求出未知项"
-    ],
-    "diagnostic_question": {
-      "question": "2：3＝8：x。x 是多少？",
-      "answer": "12"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      },
-      {
-        "id": "cms-2022:3.NA.05",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p212",
-    "name": "比例尺",
-    "domain": "图形与几何",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "application",
-    "description": "知道比例尺是图上距离与实际距离的比，能进行简单的换算。",
-    "mastery_criteria": [
-      "能说出比例尺是图上距离与实际距离的比",
-      "能由图上距离求实际距离"
-    ],
-    "diagnostic_question": {
-      "question": "比例尺是什么？",
-      "answer": "图上距离与实际距离的比"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.GG.10",
-        "confidence": "exact"
-      },
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p249",
-    "name": "图形的放大与缩小",
-    "domain": "图形与几何",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "procedural",
-    "description": "会按给定的比把简单图形放大或缩小，知道对应边成比例、对应角相等。",
-    "mastery_criteria": [
-      "能按给定的比算出放大或缩小后的边长",
-      "知道放大或缩小后图形的形状不变"
-    ],
-    "diagnostic_question": {
-      "question": "把边长 2 厘米的正方形按 1:3 放大，新正方形边长是多少厘米？",
-      "answer": "6"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.GG.04",
-        "confidence": "inferred",
-        "note": "现行六下第4单元「图形的放大与缩小」；按目录自编，待核。新版六下未出。"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p213",
-    "name": "正比例",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "conceptual",
-    "description": "认识成正比例的量：一种量扩大几倍，另一种量也扩大几倍，比值一定。",
-    "mastery_criteria": [
-      "能说出成正比例的两种量比值一定",
-      "能用比值求另一个量"
-    ],
-    "diagnostic_question": {
-      "question": "成正比例的两种量有什么特征？",
-      "answer": "比值一定"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.09",
-        "confidence": "inferred",
-        "note": "课标转写作「成正比的量」，是否为「成正比例的量」尚未与 PDF 核对，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p214",
-    "name": "反比例",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "conceptual",
-    "description": "认识成反比例的量：一种量扩大几倍，另一种量反而缩小到几分之一，乘积一定。",
-    "mastery_criteria": [
-      "能说出成反比例的两种量乘积一定",
-      "能用乘积求另一个量"
-    ],
-    "diagnostic_question": {
-      "question": "成反比例的两种量有什么特征？",
-      "answer": "乘积一定"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.09",
-        "confidence": "inferred",
-        "note": "反比例与正比例写在同一主题附近，转写条款只明确写了成正比，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p215",
-    "name": "用比例解决实际问题",
-    "domain": "数与代数",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第4单元 比例",
-    "type": "application",
-    "description": "能用正比例或反比例的关系列出比例，解决简单的实际问题。",
-    "mastery_criteria": [
-      "能判断两种量成正比例还是反比例",
-      "能列出比例并求出未知数"
-    ],
-    "diagnostic_question": {
-      "question": "3 本同样的笔记本 12 元，5 本多少元？",
-      "answer": "20"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.08",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p250",
-    "name": "自行车里的数学",
+    "id": "cnm_p306",
+    "name": "营养午餐",
     "domain": "综合与实践",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 综合与实践 自行车里的数学",
-    "type": "reasoning",
-    "description": "综合运用圆、比例等知识，探究普通自行车和变速自行车中齿数比与行进距离的关系。",
+    "chapter": "六年级下册 综合与实践 营养午餐",
+    "type": "application",
+    "description": "运用百分数与扇形统计图分析菜品及午餐的热量、脂肪、蛋白质等营养成分占比，判断搭配是否满足营养标准，并能结合统计数据解决配餐与营养成分计算问题。",
     "mastery_criteria": [
-      "能根据齿数比判断踏一圈车轮大约转几圈",
-      "能比较不同档位下骑行同样距离谁更省力或更快"
+      "能根据营养标准判断菜品搭配的热量和脂肪是否符合要求",
+      "能综合运用百分数与扇形统计图计算各类食物或营养成分的质量与占比"
     ],
     "diagnostic_question": {
-      "question": "自行车前齿轮 48 齿、后齿轮 16 齿。脚蹬转 1 圈，后轮大约转几圈？",
-      "answer": "3"
+      "question": "一份 500 克的营养午餐中，主食占总质量的 40%，蔬菜占 30%，肉蛋豆制品占 20%，汤品占 10%。这份午餐中蔬菜有多少克？",
+      "answer": "150"
     },
     "external": false,
     "standards": [
       {
-        "id": "cms-2022:3.NA.08",
+        "id": "cms-2022:3.SP.05",
         "confidence": "inferred",
-        "note": "现行六下综合与实践「自行车里的数学」；按齿数比与行进关系自编，待核。新版六下未出。"
+        "note": "人教版六下新版综合与实践「营养午餐」（依据资源站新旧对比目录新建，待原书核对），对应在生活情境中应用统计图表与百分数。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p200",
+    "name": "数与形",
+    "domain": "综合与实践",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第4单元 总复习",
+    "type": "reasoning",
+    "description": "能借助图形发现简单数列的规律，并算出接下来的一个数。",
+    "mastery_criteria": [
+      "能说出点阵或图形每次增加多少",
+      "能按规律算出下一项"
+    ],
+    "diagnostic_question": {
+      "question": "用小圆点摆正方形点阵：第 1 个图有 1 个点，第 2 个图有 4 个点，第 3 个图有 9 个点。第 5 个图有多少个点？",
+      "answer": "25"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.07",
+        "confidence": "inferred",
+        "note": "数与形内容要求无同名条款，按用字母或符号表示规律对应；人教版六下新版暂归第4单元总复习，待原书核对。"
       }
     ]
   },
@@ -7748,58 +7868,6 @@
         "id": "cms-2022:3.NA.01",
         "confidence": "inferred",
         "note": "课标没有单列自然数条款；自然数是因数、倍数、奇偶、质合数的讨论范围，取该单元对应的一条。"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p199",
-    "name": "扇形统计图",
-    "domain": "统计与概率",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第6单元 整理和复习",
-    "type": "procedural",
-    "description": "认识扇形统计图，能看出各部分占总数的多少。",
-    "mastery_criteria": [
-      "能说出扇形统计图表示部分占总数的多少",
-      "能根据百分数算出某一部分的数量"
-    ],
-    "diagnostic_question": {
-      "question": "扇形统计图适合看什么？",
-      "answer": "各部分占总数的多少"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.SP.02",
-        "confidence": "inferred",
-        "note": "转写里「会用」只明确点了条形统计图和折线统计图，扇形统计图是否另有分句待核。"
-      }
-    ]
-  },
-  {
-    "id": "cnm_p200",
-    "name": "数与形",
-    "domain": "综合与实践",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第6单元 整理和复习",
-    "type": "reasoning",
-    "description": "能借助图形发现简单数列的规律，并算出接下来的一个数。",
-    "mastery_criteria": [
-      "能说出点阵或图形每次增加多少",
-      "能按规律算出下一项"
-    ],
-    "diagnostic_question": {
-      "question": "用小圆点摆正方形点阵：第 1 个图有 1 个点，第 2 个图有 4 个点，第 3 个图有 9 个点。第 5 个图有多少个点？",
-      "answer": "25"
-    },
-    "external": false,
-    "standards": [
-      {
-        "id": "cms-2022:3.NA.07",
-        "confidence": "inferred",
-        "note": "数与形是现行六年级上册数学广角，内容要求没有同名条款，按用字母或符号表示规律来对应，待核。"
       }
     ]
   },
@@ -14133,7 +14201,7 @@
   },
   {
     "id": "cnm_226",
-    "name": "一元二次方程根与系数的关系（拓展）",
+    "name": "一元二次方程根与系数的关系",
     "domain": "数与代数",
     "grade": 9,
     "semester": "上",
@@ -28806,12 +28874,39 @@
     ]
   },
   {
+    "id": "cne_p160",
+    "name": "must 与交通规则",
+    "domain": "语法",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第1单元 Following the rules",
+    "type": "procedural",
+    "description": "用 must 和 Do not 说明交通规则。",
+    "mastery_criteria": [
+      "能选出语法正确的词或句子",
+      "能在句子里用对这个句型"
+    ],
+    "diagnostic_question": {
+      "question": "哪一句表示「你必须停」？",
+      "answer": "You must stop."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.GR.07",
+        "confidence": "exact",
+        "note": "人教 PEP 新版五下 Unit 1 Following the rules 归位（原误挂六上 U6），单元名待原书核对。"
+      }
+    ]
+  },
+  {
     "id": "cne_p155",
     "name": "城市场所",
     "domain": "词汇",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第1单元 Amazing places",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第2单元 Our community",
     "type": "conceptual",
     "description": "认读 hospital、cinema、bookstore 和 post office。",
     "mastery_criteria": [
@@ -28828,7 +28923,7 @@
       {
         "id": "ces-2022:2.VO.01",
         "confidence": "inferred",
-        "note": "人教 PEP 该单元的主题词。课标不逐词列出，词表和册次待核。"
+        "note": "人教 PEP 新版五下 Unit 2 Our community 主题词（原误挂六上 U1，已按新版归位，单元名待原书核对）。课标不逐词列出，词表和册次待核。"
       }
     ]
   },
@@ -28836,9 +28931,9 @@
     "id": "cne_p156",
     "name": "左转、右转和直行",
     "domain": "语法",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第1单元 Amazing places",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第2单元 Our community",
     "type": "procedural",
     "description": "用 Turn left、Turn right 和 Go straight 指路。",
     "mastery_criteria": [
@@ -28854,7 +28949,8 @@
     "standards": [
       {
         "id": "ces-2022:2.FU.02",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "人教 PEP 新版五下 Unit 2 Our community 归位（原误挂六上 U1），单元名待原书核对。"
       }
     ]
   },
@@ -28862,9 +28958,9 @@
     "id": "cne_p157",
     "name": "问路和指路",
     "domain": "日常表达",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第1单元 Amazing places",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第2单元 Our community",
     "type": "application",
     "description": "用 How can I get to 问路，并用 next to 说明在旁边。",
     "mastery_criteria": [
@@ -28881,7 +28977,7 @@
       {
         "id": "ces-2022:2.FU.02",
         "confidence": "inferred",
-        "note": "教材中的功能句。课标没有逐句列出，待核。"
+        "note": "教材中的功能句，按人教 PEP 新版归位五下 Unit 2 Our community（原误挂六上 U1），单元名待原书核对。课标没有逐句列出，待核。"
       }
     ]
   },
@@ -28889,9 +28985,9 @@
     "id": "cne_p158",
     "name": "读懂指路",
     "domain": "读写",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第1单元 Amazing places",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第2单元 Our community",
     "type": "application",
     "description": "读指路短文，找出怎么走。",
     "mastery_criteria": [
@@ -28908,7 +29004,196 @@
       {
         "id": "ces-2022:2.RW.01",
         "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
+        "note": "用文字把图意或短文写进题干，考查认读和理解。按人教 PEP 新版归位五下 Unit 2 Our community（原误挂六上 U1），单元名待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p159",
+    "name": "交通工具",
+    "domain": "词汇",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第5单元 Travelling around",
+    "type": "conceptual",
+    "description": "认读 bus、plane、ship 和 train。",
+    "mastery_criteria": [
+      "能选出单词的中文意思",
+      "能根据中文选出英文单词"
+    ],
+    "diagnostic_question": {
+      "question": "哪个单词的意思是「公共汽车」？",
+      "answer": "bus"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 新版五下 Unit 5 Travelling around 主题词（原误挂六上 U6，已按新版归位，单元名待原书核对）。课标不逐词列出，词表和册次待核。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p161",
+    "name": "说明出行方式",
+    "domain": "日常表达",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第5单元 Travelling around",
+    "type": "application",
+    "description": "用 I come to school by 说明怎么来学校。",
+    "mastery_criteria": [
+      "能选出符合情境的英文句子",
+      "能读懂这个功能句在问什么或在说什么"
+    ],
+    "diagnostic_question": {
+      "question": "想说自己骑自行车来学校，应说哪一句？",
+      "answer": "I come to school by bike."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "教材中的功能句，按人教 PEP 新版归位五下 Unit 5 Travelling around（原误挂六上 U6），单元名待原书核对。课标没有逐句列出，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p162",
+    "name": "读懂交通规则",
+    "domain": "读写",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第5单元 Travelling around",
+    "type": "application",
+    "description": "读交通短文，按文字找出规则。",
+    "mastery_criteria": [
+      "能根据短文选出与文字一致的信息",
+      "能选出和短文意思一致的句子"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：I come to school by bus. Amy says, \"I come by bike.\" Amy 怎么来学校？",
+      "answer": "骑自行车"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "用文字把图意或短文写进题干，考查认读和理解。按人教 PEP 新版归位五下 Unit 5 Travelling around（原误挂六上 U6），单元名待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p163",
+    "name": "周末计划",
+    "domain": "词汇",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第6单元 Making a travel plan",
+    "type": "conceptual",
+    "description": "认读 film、trip、supermarket 和 dictionary。",
+    "mastery_criteria": [
+      "能选出单词的中文意思",
+      "能根据中文选出英文单词"
+    ],
+    "diagnostic_question": {
+      "question": "哪个单词的意思是「电影」？",
+      "answer": "film"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 新版五下 Unit 6 Making a travel plan 主题词（原误挂六上 U2，已按新版归位，单元名待原书核对）。课标不逐词列出，词表和册次待核。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p164",
+    "name": "be going to 一般将来时",
+    "domain": "语法",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第6单元 Making a travel plan",
+    "type": "procedural",
+    "description": "用 am、is、are going to 表达打算或将要做的事。",
+    "mastery_criteria": [
+      "能选出语法正确的词或句子",
+      "能在句子里用对这个句型"
+    ],
+    "diagnostic_question": {
+      "question": "哪一句表示「我打算去旅行」？",
+      "answer": "I am going to take a trip."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.GR.06",
+        "confidence": "exact",
+        "note": "人教 PEP 新版五下 Unit 6 Making a travel plan 归位（原误挂六上 U2），单元名待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p165",
+    "name": "谈论计划",
+    "domain": "日常表达",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第6单元 Making a travel plan",
+    "type": "application",
+    "description": "用 be going to 说出周末计划。",
+    "mastery_criteria": [
+      "能选出符合情境的英文句子",
+      "能读懂这个功能句在问什么或在说什么"
+    ],
+    "diagnostic_question": {
+      "question": "想说自己明天打算去旅行，应说哪一句？",
+      "answer": "I am going to take a trip tomorrow."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "教材中的功能句，按人教 PEP 新版归位五下 Unit 6 Making a travel plan（原误挂六上 U2），单元名待原书核对。课标没有逐句列出，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p166",
+    "name": "读懂周末计划",
+    "domain": "读写",
+    "grade": 5,
+    "semester": "下",
+    "chapter": "五年级下册 第6单元 Making a travel plan",
+    "type": "application",
+    "description": "读计划短文，找出谁打算做什么。",
+    "mastery_criteria": [
+      "能根据短文选出与文字一致的信息",
+      "能选出和短文意思一致的句子"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：I am going to see a film. Amy is going to the supermarket. Amy 打算去哪里？",
+      "answer": "超市"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "用文字把图意或短文写进题干，考查认读和理解。按人教 PEP 新版归位五下 Unit 6 Making a travel plan（原误挂六上 U2），单元名待原书核对。"
       }
     ]
   },
@@ -29045,21 +29330,21 @@
     ]
   },
   {
-    "id": "cne_p163",
-    "name": "周末计划",
+    "id": "cne_p223",
+    "name": "假期活动词汇",
     "domain": "词汇",
     "grade": 6,
     "semester": "上",
-    "chapter": "六年级上册 第2单元 Getting together",
+    "chapter": "六年级上册 第1单元 Amazing places",
     "type": "conceptual",
-    "description": "认读 film、trip、supermarket 和 dictionary。",
+    "description": "认读 rode a horse、went camping、went fishing、hurt my foot、took pictures、bought gifts 等假期活动（Unit3 Part A/B）。",
     "mastery_criteria": [
-      "能选出单词的中文意思",
-      "能根据中文选出英文单词"
+      "能选出假期活动短语的意思",
+      "能根据中文选出英文短语"
     ],
     "diagnostic_question": {
-      "question": "哪个单词的意思是「电影」？",
-      "answer": "film"
+      "question": "「骑马」的过去式短语是？",
+      "answer": "rode a horse"
     },
     "external": false,
     "subject": "english",
@@ -29067,52 +29352,53 @@
       {
         "id": "ces-2022:2.VO.01",
         "confidence": "inferred",
-        "note": "人教 PEP 该单元的主题词。课标不逐词列出，词表和册次待核。"
+        "note": "按人教 PEP 六年级上册新版 Unit 1 Amazing places 归位（原挂旧版六下），待原书核对。"
       }
     ]
   },
   {
-    "id": "cne_p164",
-    "name": "be going to 一般将来时",
+    "id": "cne_p224",
+    "name": "Where did you go 问去向",
     "domain": "语法",
     "grade": 6,
     "semester": "上",
-    "chapter": "六年级上册 第2单元 Getting together",
+    "chapter": "六年级上册 第1单元 Amazing places",
     "type": "procedural",
-    "description": "用 am、is、are going to 表达打算或将要做的事。",
+    "description": "用 Where did you go …? / I went to … 询问和回答过去去过的地方。",
     "mastery_criteria": [
-      "能选出语法正确的词或句子",
-      "能在句子里用对这个句型"
+      "能选出正确的过去去向问句",
+      "能用 went to 回答"
     ],
     "diagnostic_question": {
-      "question": "哪一句表示「我打算去旅行」？",
-      "answer": "I am going to take a trip."
+      "question": "想问「你去了哪里？」，应选哪一句？",
+      "answer": "Where did you go?"
     },
     "external": false,
     "subject": "english",
     "standards": [
       {
-        "id": "ces-2022:2.GR.06",
-        "confidence": "exact"
+        "id": "ces-2022:2.GR.07",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 1 Amazing places 归位（原挂旧版六下），待原书核对。"
       }
     ]
   },
   {
-    "id": "cne_p165",
-    "name": "谈论计划",
+    "id": "cne_p225",
+    "name": "What did you do 问活动",
     "domain": "日常表达",
     "grade": 6,
     "semester": "上",
-    "chapter": "六年级上册 第2单元 Getting together",
+    "chapter": "六年级上册 第1单元 Amazing places",
     "type": "application",
-    "description": "用 be going to 说出周末计划。",
+    "description": "用 What did you do …? / I rode … / I went … 询问和回答过去做的事。",
     "mastery_criteria": [
-      "能选出符合情境的英文句子",
-      "能读懂这个功能句在问什么或在说什么"
+      "能选出正确的过去活动问句",
+      "能用过去式短语回答"
     ],
     "diagnostic_question": {
-      "question": "想说自己明天打算去旅行，应说哪一句？",
-      "answer": "I am going to take a trip tomorrow."
+      "question": "想问「你在那里做了什么？」，应选哪一句？",
+      "answer": "What did you do there?"
     },
     "external": false,
     "subject": "english",
@@ -29120,26 +29406,80 @@
       {
         "id": "ces-2022:2.FU.02",
         "confidence": "inferred",
-        "note": "教材中的功能句。课标没有逐句列出，待核。"
+        "note": "按人教 PEP 六年级上册新版 Unit 1 Amazing places 归位（原挂旧版六下），待原书核对。"
       }
     ]
   },
   {
-    "id": "cne_p166",
-    "name": "读懂周末计划",
+    "id": "cne_p226",
+    "name": "怎么去的与和谁去的",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第1单元 Amazing places",
+    "type": "application",
+    "description": "用 How did you go …? / Who did you go with? 询问出行方式和同伴。",
+    "mastery_criteria": [
+      "能选出正确的问句",
+      "能用 by plane / with my parents 等回答"
+    ],
+    "diagnostic_question": {
+      "question": "想问「你怎么去的？」，应选哪一句？",
+      "answer": "How did you go there?"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 1 Amazing places 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p227",
+    "name": "谈论假期旅行",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第1单元 Amazing places",
+    "type": "application",
+    "description": "综合用 Where / What / How / Who 谈论一次假期旅行经历。",
+    "mastery_criteria": [
+      "能选出完整的旅行对话答句",
+      "能读懂简短旅行对话"
+    ],
+    "diagnostic_question": {
+      "question": "对话：—Where did you go over the holiday? —____.",
+      "answer": "I went to Hangzhou."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 1 Amazing places 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p228",
+    "name": "读懂假期旅行短文",
     "domain": "读写",
     "grade": 6,
     "semester": "上",
-    "chapter": "六年级上册 第2单元 Getting together",
+    "chapter": "六年级上册 第1单元 Amazing places",
     "type": "application",
-    "description": "读计划短文，找出谁打算做什么。",
+    "description": "读假期旅行短文或日记，找出地点、同伴、交通方式和活动。",
     "mastery_criteria": [
-      "能根据短文选出与文字一致的信息",
-      "能选出和短文意思一致的句子"
+      "能根据短文选出旅行信息",
+      "能选出和短文一致的句子"
     ],
     "diagnostic_question": {
-      "question": "读一读：I am going to see a film. Amy is going to the supermarket. Amy 打算去哪里？",
-      "answer": "超市"
+      "question": "读一读：Last holiday I went to Sanya with my parents by plane. I went swimming. 我去了哪里？",
+      "answer": "三亚"
     },
     "external": false,
     "subject": "english",
@@ -29147,7 +29487,7 @@
       {
         "id": "ces-2022:2.RW.01",
         "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
+        "note": "按人教 PEP 六年级上册新版 Unit 1 Amazing places 归位（原挂旧版六下），待原书核对。"
       }
     ]
   },
@@ -29175,6 +29515,168 @@
         "id": "ces-2022:2.VO.01",
         "confidence": "inferred",
         "note": "依据 dzkbw pep6s_2026（2026 秋）单元目录补点，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p241",
+    "name": "周末活动词汇",
+    "domain": "词汇",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第2单元 Getting together",
+    "type": "conceptual",
+    "description": "认读 cleaned my room、washed my clothes、stayed at home、had a cold、slept、read a book 等周末活动（Unit2 Part A/B）。",
+    "mastery_criteria": [
+      "能选出周末活动短语的意思",
+      "能根据中文选出英文短语"
+    ],
+    "diagnostic_question": {
+      "question": "「打扫房间」的过去式短语是？",
+      "answer": "cleaned my room"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 2 Getting together 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p242",
+    "name": "Did you 问周末活动",
+    "domain": "语法",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第2单元 Getting together",
+    "type": "procedural",
+    "description": "用 Did you …? / Yes, I did. / No, I didn't. 询问和回答上周末是否做某事。",
+    "mastery_criteria": [
+      "能选出正确的 Did 问句",
+      "能用 did / didn't 简短回答"
+    ],
+    "diagnostic_question": {
+      "question": "想问「你上周末打扫房间了吗？」，应选哪一句？",
+      "answer": "Did you clean your room last weekend?"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.GR.07",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 2 Getting together 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p243",
+    "name": "How was your weekend",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第2单元 Getting together",
+    "type": "application",
+    "description": "用 How was your weekend? / It was good/fine/OK. / It wasn't good. 评价上周末。",
+    "mastery_criteria": [
+      "能选出正确的评价问句和答句",
+      "能读懂简短周末评价"
+    ],
+    "diagnostic_question": {
+      "question": "想问「你周末过得怎么样？」，应选哪一句？",
+      "answer": "How was your weekend?"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 2 Getting together 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p187",
+    "name": "谈论上周末",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第2单元 Getting together",
+    "type": "application",
+    "description": "用 What did you do last weekend? 谈论已经发生的周末。",
+    "mastery_criteria": [
+      "能选出符合情境的英文句子",
+      "能读懂这个功能句在问什么或在说什么"
+    ],
+    "diagnostic_question": {
+      "question": "想问上周末做了什么，应说哪一句？",
+      "answer": "What did you do last weekend?"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 2 Getting together 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p244",
+    "name": "用过去式说周末安排",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第2单元 Getting together",
+    "type": "application",
+    "description": "综合用过去式说出上周末做了什么、没做什么，并简单评价。",
+    "mastery_criteria": [
+      "能选出完整的周末经历句子",
+      "能读懂简短周末对话"
+    ],
+    "diagnostic_question": {
+      "question": "想说「我上周末洗衣服了，很忙」，应选哪一句？",
+      "answer": "I washed my clothes last weekend. It was busy."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 2 Getting together 归位（原挂旧版六下），待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p188",
+    "name": "读懂上周末日记",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 第2单元 Getting together",
+    "type": "application",
+    "description": "读过去时日记，找出做了什么。",
+    "mastery_criteria": [
+      "能根据短文选出与文字一致的信息",
+      "能选出和短文意思一致的句子"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：Last weekend I cleaned my room. I did not watch TV. 这个人看电视了吗？",
+      "answer": "没有"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "按人教 PEP 六年级上册新版 Unit 2 Getting together 归位（原挂旧版六下），待原书核对。"
       }
     ]
   },
@@ -29529,113 +30031,6 @@
     ]
   },
   {
-    "id": "cne_p159",
-    "name": "交通工具",
-    "domain": "词汇",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第6单元 Energy, nature and us",
-    "type": "conceptual",
-    "description": "认读 bus、plane、ship 和 train。",
-    "mastery_criteria": [
-      "能选出单词的中文意思",
-      "能根据中文选出英文单词"
-    ],
-    "diagnostic_question": {
-      "question": "哪个单词的意思是「公共汽车」？",
-      "answer": "bus"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.VO.01",
-        "confidence": "inferred",
-        "note": "人教 PEP 该单元的主题词。课标不逐词列出，词表和册次待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p160",
-    "name": "must 与交通规则",
-    "domain": "语法",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第6单元 Energy, nature and us",
-    "type": "procedural",
-    "description": "用 must 和 Do not 说明交通规则。",
-    "mastery_criteria": [
-      "能选出语法正确的词或句子",
-      "能在句子里用对这个句型"
-    ],
-    "diagnostic_question": {
-      "question": "哪一句表示「你必须停」？",
-      "answer": "You must stop."
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.GR.07",
-        "confidence": "exact"
-      }
-    ]
-  },
-  {
-    "id": "cne_p161",
-    "name": "说明出行方式",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第6单元 Energy, nature and us",
-    "type": "application",
-    "description": "用 I come to school by 说明怎么来学校。",
-    "mastery_criteria": [
-      "能选出符合情境的英文句子",
-      "能读懂这个功能句在问什么或在说什么"
-    ],
-    "diagnostic_question": {
-      "question": "想说自己骑自行车来学校，应说哪一句？",
-      "answer": "I come to school by bike."
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "教材中的功能句。课标没有逐句列出，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p162",
-    "name": "读懂交通规则",
-    "domain": "读写",
-    "grade": 6,
-    "semester": "上",
-    "chapter": "六年级上册 第6单元 Energy, nature and us",
-    "type": "application",
-    "description": "读交通短文，按文字找出规则。",
-    "mastery_criteria": [
-      "能根据短文选出与文字一致的信息",
-      "能选出和短文意思一致的句子"
-    ],
-    "diagnostic_question": {
-      "question": "读一读：I come to school by bus. Amy says, \"I come by bike.\" Amy 怎么来学校？",
-      "answer": "骑自行车"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.RW.01",
-        "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
-      }
-    ]
-  },
-  {
     "id": "cne_p207",
     "name": "能源与节约词汇",
     "domain": "词汇",
@@ -29690,12 +30085,201 @@
     ]
   },
   {
+    "id": "cne_p276",
+    "name": "博物馆里的综合复习",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 Revision Learning in museums",
+    "type": "application",
+    "description": "在科学馆、自然馆等博物馆场景中，综合运用六年级上册的旅行见闻、健康生活、合理花销、太空探索和节能环保等词汇与常见时态，读懂告示、导览与参观短文。",
+    "mastery_criteria": [
+      "能读懂博物馆导览牌与参观短文中的票价、展厅主题及节能环保提示",
+      "能结合上下文区分过去参观经历、日常健康建议与未来参观打算"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：Last Sunday, Lin Tao visited the Science Museum. He saw a model of a space station there. 林涛上周日去了哪里？",
+      "answer": "科学博物馆"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "依据人教 PEP 六年级上册新版目录 Revision Learning in museums 新建综合复习点，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p277",
+    "name": "国家与语言词汇",
+    "domain": "词汇",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 冬令营与英雄",
+    "type": "conceptual",
+    "description": "认读并区分与冬令营、国家及语言相关的常见词汇，如 camp、country、language、Chinese、English、Russian、Japanese 等，能在自我介绍和交友语境中正确选用。",
+    "mastery_criteria": [
+      "能辨认 camp、language、Russian、Japanese 等国家与语言词汇的中文含义",
+      "能在句子语境中区分国家名与对应语言或国籍形容词的用法"
+    ],
+    "diagnostic_question": {
+      "question": "单词 language 的意思是？",
+      "answer": "语言"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p278",
+    "name": "谈论心目中的英雄",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 冬令营与英雄",
+    "type": "application",
+    "description": "用 Who is your hero?、Why do you like/admire him or her? 与 Because he/she is brave/helpful... 等句型谈论心目中的英雄及其品质与原因。",
+    "mastery_criteria": [
+      "能用 Who is your hero? 询问他人心目中的英雄并得体应答",
+      "能用 hero、brave、helpful 及 because 从句说明敬佩某人的原因"
+    ],
+    "diagnostic_question": {
+      "question": "想问同学「谁是你心目中的英雄？」，应选哪一句？",
+      "answer": "Who is your hero?"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p279",
+    "name": "读懂英雄短文",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第1单元 冬令营与英雄",
+    "type": "application",
+    "description": "读懂介绍救援人员、医护人员、科学家及身边普通榜样的简短英文人物故事，提取职业、主要事迹和作者评价。",
+    "mastery_criteria": [
+      "能从人物短文中找出英雄的职业和具体助人事迹",
+      "能理解文章主旨，判断哪些陈述与短文内容一致"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：Wang Lei is a rescue worker. Last month, he helped three hikers get out of a rainy mountain safely. 王磊的职业是？",
+      "answer": "救援人员"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p280",
+    "name": "传统文化词汇",
+    "domain": "词汇",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第2单元 传统故事与智慧",
+    "type": "conceptual",
+    "description": "掌握与传统故事、民间智慧和坚持奋斗相关的常用词汇，如 tradition、traditional、wisdom、ancient、canal、never give up 等，并能在句子中准确理解。",
+    "mastery_criteria": [
+      "能辨认 tradition、wisdom、canal 等传统文化与故事主题词汇的词义",
+      "能在语境中选用合适词汇并理解 never give up 等常见短语"
+    ],
+    "diagnostic_question": {
+      "question": "单词 wisdom 的意思是？",
+      "answer": "智慧"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p281",
+    "name": "读懂传统故事",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第2单元 传统故事与智慧",
+    "type": "application",
+    "description": "读懂用一般过去时讲述的中华传统故事和智慧小故事（如移山、砸缸救人、开渠引水、称象等常识性故事梗概），抓住关键事件和蕴含的品质或道理。",
+    "mastery_criteria": [
+      "能根据简短英文传统故事准确提取人物行动和解决办法",
+      "能概括故事体现的智慧、合作或坚持等品质"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：Long ago, an old man decided to move two huge mountains in front of his house. He said his children and grandchildren would keep digging. 这位老人决定做什么？",
+      "answer": "移走家门前的两座大山"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p282",
+    "name": "故事的五要素",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第2单元 传统故事与智慧",
+    "type": "conceptual",
+    "description": "理解阅读英文叙事短文时常用的故事五要素——人物（Who）、时间（When）、地点（Where）、事件（What happened）与结局或道理（Ending / What we learn），并能从短文中准确对应提取。",
+    "mastery_criteria": [
+      "能把 Who、When、Where、What happened 与故事中对应信息匹配起来",
+      "能结合整篇小故事归纳时间、人物、事件及收获"
+    ],
+    "diagnostic_question": {
+      "question": "读英文故事时，要想知道故事的「人物」是谁，应该抓哪一个要素问题？",
+      "answer": "Who"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.02",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
     "id": "cne_p179",
     "name": "陈述句和疑问句的语调",
     "domain": "语音",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第1单元 How tall are you",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "procedural",
     "description": "一般疑问句通常用升调，陈述句、祈使句和特殊疑问句通常用降调。",
     "mastery_criteria": [
@@ -29711,7 +30295,8 @@
     "standards": [
       {
         "id": "ces-2022:2.PH.02",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -29721,7 +30306,7 @@
     "domain": "词汇",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第1单元 How tall are you",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "conceptual",
     "description": "认读 metre、kilogram、size 和 heavy。",
     "mastery_criteria": [
@@ -29738,7 +30323,7 @@
       {
         "id": "ces-2022:2.VO.01",
         "confidence": "inferred",
-        "note": "人教 PEP 该单元的主题词。课标不逐词列出，词表和册次待核。"
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -29748,7 +30333,7 @@
     "domain": "语法",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第1单元 How tall are you",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "procedural",
     "description": "能写出 tall、long、heavy 的比较级 taller、longer、heavier。",
     "mastery_criteria": [
@@ -29764,7 +30349,8 @@
     "standards": [
       {
         "id": "ces-2022:2.GR.09",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -29774,7 +30360,7 @@
     "domain": "语法",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第1单元 How tall are you",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "procedural",
     "description": "用比较级加 than 对两者进行比较。",
     "mastery_criteria": [
@@ -29790,7 +30376,8 @@
     "standards": [
       {
         "id": "ces-2022:2.GR.09",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -29800,7 +30387,7 @@
     "domain": "日常表达",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第1单元 How tall are you",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "application",
     "description": "用 How tall are you? 和 How heavy are you? 询问身高、体重。",
     "mastery_criteria": [
@@ -29817,7 +30404,7 @@
       {
         "id": "ces-2022:2.FU.02",
         "confidence": "inferred",
-        "note": "教材中的功能句。课标没有逐句列出，待核。"
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -29827,7 +30414,7 @@
     "domain": "读写",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第1单元 How tall are you",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "application",
     "description": "读比较短文，按数字判断谁更高或更重。",
     "mastery_criteria": [
@@ -29844,331 +30431,7 @@
       {
         "id": "ces-2022:2.RW.01",
         "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p241",
-    "name": "周末活动词汇",
-    "domain": "词汇",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第2单元 Last weekend",
-    "type": "conceptual",
-    "description": "认读 cleaned my room、washed my clothes、stayed at home、had a cold、slept、read a book 等周末活动（Unit2 Part A/B）。",
-    "mastery_criteria": [
-      "能选出周末活动短语的意思",
-      "能根据中文选出英文短语"
-    ],
-    "diagnostic_question": {
-      "question": "「打扫房间」的过去式短语是？",
-      "answer": "cleaned my room"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.VO.01",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit2 Last weekend / Recycle 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p242",
-    "name": "Did you 问周末活动",
-    "domain": "语法",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第2单元 Last weekend",
-    "type": "procedural",
-    "description": "用 Did you …? / Yes, I did. / No, I didn't. 询问和回答上周末是否做某事。",
-    "mastery_criteria": [
-      "能选出正确的 Did 问句",
-      "能用 did / didn't 简短回答"
-    ],
-    "diagnostic_question": {
-      "question": "想问「你上周末打扫房间了吗？」，应选哪一句？",
-      "answer": "Did you clean your room last weekend?"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.GR.07",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit2 Last weekend / Recycle 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p243",
-    "name": "How was your weekend",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第2单元 Last weekend",
-    "type": "application",
-    "description": "用 How was your weekend? / It was good/fine/OK. / It wasn't good. 评价上周末。",
-    "mastery_criteria": [
-      "能选出正确的评价问句和答句",
-      "能读懂简短周末评价"
-    ],
-    "diagnostic_question": {
-      "question": "想问「你周末过得怎么样？」，应选哪一句？",
-      "answer": "How was your weekend?"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit2 Last weekend / Recycle 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p187",
-    "name": "谈论上周末",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第2单元 Last weekend",
-    "type": "application",
-    "description": "用 What did you do last weekend? 谈论已经发生的周末。",
-    "mastery_criteria": [
-      "能选出符合情境的英文句子",
-      "能读懂这个功能句在问什么或在说什么"
-    ],
-    "diagnostic_question": {
-      "question": "想问上周末做了什么，应说哪一句？",
-      "answer": "What did you do last weekend?"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "教材中的功能句。课标没有逐句列出，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p244",
-    "name": "用过去式说周末安排",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第2单元 Last weekend",
-    "type": "application",
-    "description": "综合用过去式说出上周末做了什么、没做什么，并简单评价。",
-    "mastery_criteria": [
-      "能选出完整的周末经历句子",
-      "能读懂简短周末对话"
-    ],
-    "diagnostic_question": {
-      "question": "想说「我上周末洗衣服了，很忙」，应选哪一句？",
-      "answer": "I washed my clothes last weekend. It was busy."
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit2 Last weekend / Recycle 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p188",
-    "name": "读懂上周末日记",
-    "domain": "读写",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第2单元 Last weekend",
-    "type": "application",
-    "description": "读过去时日记，找出做了什么。",
-    "mastery_criteria": [
-      "能根据短文选出与文字一致的信息",
-      "能选出和短文意思一致的句子"
-    ],
-    "diagnostic_question": {
-      "question": "读一读：Last weekend I cleaned my room. I did not watch TV. 这个人看电视了吗？",
-      "answer": "没有"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.RW.01",
-        "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p223",
-    "name": "假期活动词汇",
-    "domain": "词汇",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第3单元 Where did you go",
-    "type": "conceptual",
-    "description": "认读 rode a horse、went camping、went fishing、hurt my foot、took pictures、bought gifts 等假期活动（Unit3 Part A/B）。",
-    "mastery_criteria": [
-      "能选出假期活动短语的意思",
-      "能根据中文选出英文短语"
-    ],
-    "diagnostic_question": {
-      "question": "「骑马」的过去式短语是？",
-      "answer": "rode a horse"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.VO.01",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit3 Where did you go 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p224",
-    "name": "Where did you go 问去向",
-    "domain": "语法",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第3单元 Where did you go",
-    "type": "procedural",
-    "description": "用 Where did you go …? / I went to … 询问和回答过去去过的地方。",
-    "mastery_criteria": [
-      "能选出正确的过去去向问句",
-      "能用 went to 回答"
-    ],
-    "diagnostic_question": {
-      "question": "想问「你去了哪里？」，应选哪一句？",
-      "answer": "Where did you go?"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.GR.07",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit3 Where did you go 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p225",
-    "name": "What did you do 问活动",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第3单元 Where did you go",
-    "type": "application",
-    "description": "用 What did you do …? / I rode … / I went … 询问和回答过去做的事。",
-    "mastery_criteria": [
-      "能选出正确的过去活动问句",
-      "能用过去式短语回答"
-    ],
-    "diagnostic_question": {
-      "question": "想问「你在那里做了什么？」，应选哪一句？",
-      "answer": "What did you do there?"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit3 Where did you go 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p226",
-    "name": "怎么去的与和谁去的",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第3单元 Where did you go",
-    "type": "application",
-    "description": "用 How did you go …? / Who did you go with? 询问出行方式和同伴。",
-    "mastery_criteria": [
-      "能选出正确的问句",
-      "能用 by plane / with my parents 等回答"
-    ],
-    "diagnostic_question": {
-      "question": "想问「你怎么去的？」，应选哪一句？",
-      "answer": "How did you go there?"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit3 Where did you go 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p227",
-    "name": "谈论假期旅行",
-    "domain": "日常表达",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第3单元 Where did you go",
-    "type": "application",
-    "description": "综合用 Where / What / How / Who 谈论一次假期旅行经历。",
-    "mastery_criteria": [
-      "能选出完整的旅行对话答句",
-      "能读懂简短旅行对话"
-    ],
-    "diagnostic_question": {
-      "question": "对话：—Where did you go over the holiday? —____.",
-      "answer": "I went to Hangzhou."
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.FU.02",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit3 Where did you go 补点，待核。"
-      }
-    ]
-  },
-  {
-    "id": "cne_p228",
-    "name": "读懂假期旅行短文",
-    "domain": "读写",
-    "grade": 6,
-    "semester": "下",
-    "chapter": "六年级下册 第3单元 Where did you go",
-    "type": "application",
-    "description": "读假期旅行短文或日记，找出地点、同伴、交通方式和活动。",
-    "mastery_criteria": [
-      "能根据短文选出旅行信息",
-      "能选出和短文一致的句子"
-    ],
-    "diagnostic_question": {
-      "question": "读一读：Last holiday I went to Sanya with my parents by plane. I went swimming. 我去了哪里？",
-      "answer": "三亚"
-    },
-    "external": false,
-    "subject": "english",
-    "standards": [
-      {
-        "id": "ces-2022:2.RW.01",
-        "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit3 Where did you go 补点，待核。"
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -30178,7 +30441,7 @@
     "domain": "词汇",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第4单元 Then and now",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "conceptual",
     "description": "认读 ago、different、active 和 Internet。",
     "mastery_criteria": [
@@ -30195,7 +30458,7 @@
       {
         "id": "ces-2022:2.VO.01",
         "confidence": "inferred",
-        "note": "人教 PEP 该单元的主题词。课标不逐词列出，词表和册次待核。"
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -30205,7 +30468,7 @@
     "domain": "语法",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第4单元 Then and now",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "procedural",
     "description": "用 was 和 were 表示过去的状态，用 There was 表示过去有。",
     "mastery_criteria": [
@@ -30221,7 +30484,8 @@
     "standards": [
       {
         "id": "ces-2022:2.GR.08",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -30231,7 +30495,7 @@
     "domain": "日常表达",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第4单元 Then and now",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "application",
     "description": "用 Before, I was ... Now, I am ... 比较过去和现在。",
     "mastery_criteria": [
@@ -30248,7 +30512,7 @@
       {
         "id": "ces-2022:2.FU.02",
         "confidence": "inferred",
-        "note": "教材中的功能句。课标没有逐句列出，待核。"
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -30258,7 +30522,7 @@
     "domain": "读写",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第4单元 Then and now",
+    "chapter": "六年级下册 第3单元 变化与通信",
     "type": "application",
     "description": "读今昔短文，分清过去和现在。",
     "mastery_criteria": [
@@ -30275,7 +30539,142 @@
       {
         "id": "ces-2022:2.RW.01",
         "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
+        "note": "按人教 PEP 六下新版第3单元「变化与通信」归位，英文单元原名与正文待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p283",
+    "name": "通信方式词汇",
+    "domain": "词汇",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第3单元 变化与通信",
+    "type": "conceptual",
+    "description": "认读与古今通信方式相关的核心词汇，如 communication、letter、postcard、email、telephone、smartphone、video call、message、Internet 等，能在生活语境中正确选择。",
+    "mastery_criteria": [
+      "能辨认 communication、email、video call、Internet 等通信词汇的中文意思",
+      "能根据交际情境选择恰当的通信方式词汇填空"
+    ],
+    "diagnostic_question": {
+      "question": "单词 communication 的中文意思是？",
+      "answer": "通信；交流"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p284",
+    "name": "读懂通信方式的变化",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第3单元 变化与通信",
+    "type": "application",
+    "description": "读懂比较过去与现在通信方式的简短英文语篇，综合运用一般过去时、一般现在时与形容词比较级（faster、easier、better）把握古今变化与人物观点。",
+    "mastery_criteria": [
+      "能从今昔通信对比短文中找出过去与现在各自使用的通信工具及耗时变化",
+      "能理解含比较级与转折连词的句子，准确概括人物态度"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：In the past, my grandpa wrote letters to his friend in Beijing. It took about a week for a letter to arrive. 过去一封信大约要多久才能寄到？",
+      "answer": "大约一周"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p285",
+    "name": "发明词汇",
+    "domain": "词汇",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第4单元 重要发明",
+    "type": "conceptual",
+    "description": "认读与人类重要发明相关的常用词汇，如 invention、inventor、invent、paper、printing、compass、gunpowder 等，能在介绍发明的句子中准确识别。",
+    "mastery_criteria": [
+      "能辨认 invention、compass、gunpowder、printing 等发明主题词汇的词义",
+      "能在简短句子中选出恰当的发明词汇补全语义"
+    ],
+    "diagnostic_question": {
+      "question": "单词 invention 的意思是？",
+      "answer": "发明；发明物"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.VO.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p286",
+    "name": "谈论发明为什么重要",
+    "domain": "日常表达",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第4单元 重要发明",
+    "type": "application",
+    "description": "用 important、useful、because 与 I want to invent... 等句型说明某项发明为何重要、如何改变生活，并表达自己对未来发明的设想。",
+    "mastery_criteria": [
+      "能用 because 说明指南针、纸张、电灯等发明发挥的作用",
+      "能用 I want to invent... 表达自己想创造的实用发明"
+    ],
+    "diagnostic_question": {
+      "question": "想表达「指南针很重要，因为它帮助人们辨别方向」，应选哪一句？",
+      "answer": "The compass is important because it helps people find the way."
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.FU.02",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
+      }
+    ]
+  },
+  {
+    "id": "cne_p287",
+    "name": "读懂发明短文",
+    "domain": "读写",
+    "grade": 6,
+    "semester": "下",
+    "chapter": "六年级下册 第4单元 重要发明",
+    "type": "application",
+    "description": "读懂介绍古代与现代发明、未来发明构想及个人成长规划（含 set goals、make plans 等表达）的简短英文语篇，提取因果关系与核心观点。",
+    "mastery_criteria": [
+      "能读懂发明前后生活变化的对比信息与未来发明设想",
+      "能在短文中理解 set goals、make plans 等表达并概括作者观点"
+    ],
+    "diagnostic_question": {
+      "question": "读一读：Before paper appeared, people wrote on heavy bamboo slips. After paper was invented, books became much lighter and easier to carry. 纸发明之后，书本有什么变化？",
+      "answer": "更轻、更容易携带"
+    },
+    "external": false,
+    "subject": "english",
+    "standards": [
+      {
+        "id": "ces-2022:2.RW.01",
+        "confidence": "inferred",
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
       }
     ]
   },
@@ -30285,7 +30684,7 @@
     "domain": "词汇",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第4单元 Then and now",
+    "chapter": "六年级下册 Revision 毕业周",
     "type": "conceptual",
     "description": "在句子里区分 there 与 their、its 与 it's、too 与 two。挂在本册是便于复习，册次待核。",
     "mastery_criteria": [
@@ -30301,7 +30700,8 @@
     "standards": [
       {
         "id": "ces-2022:2.VO.02",
-        "confidence": "exact"
+        "confidence": "exact",
+        "note": "按人教 PEP 六下新版 Revision 毕业周归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
@@ -30311,7 +30711,7 @@
     "domain": "读写",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 第4单元 Then and now",
+    "chapter": "六年级下册 Revision 毕业周",
     "type": "application",
     "description": "读一封写明时间、地点和事件的短信，抓住这三项。",
     "mastery_criteria": [
@@ -30328,34 +30728,34 @@
       {
         "id": "ces-2022:2.RW.02",
         "confidence": "inferred",
-        "note": "用文字把图意或短文写进题干，考查认读和理解。册次待核。"
+        "note": "按人教 PEP 六下新版 Revision 毕业周归位，英文单元原名与正文待原书核对。"
       }
     ]
   },
   {
-    "id": "cne_p245",
-    "name": "复习：Mike 的快乐日子",
+    "id": "cne_p288",
+    "name": "毕业周综合复习",
     "domain": "读写",
     "grade": 6,
     "semester": "下",
-    "chapter": "六年级下册 复习 Mike's happy days",
+    "chapter": "六年级下册 Revision 毕业周",
     "type": "application",
-    "description": "综合复习比较级、上周末和假期旅行：读 Mike's happy days 类短文，找出身高比较、周末活动和旅行经历。",
+    "description": "在小学毕业周回顾与展望情境中，综合运用形容词比较级、一般过去时、一般现在时及将来计划表达（set goals、make plans、be going to、will），读懂毕业日程、留言与发言短文。",
     "mastery_criteria": [
-      "能根据短文选出比较或过去经历信息",
-      "能选出和短文一致的句子"
+      "能在毕业情境中辨别并正确运用过去时回忆、比较级描述成长与将来时制定计划",
+      "能读懂综合运用多时态的毕业周短文并提取不同时间段的信息"
     ],
     "diagnostic_question": {
-      "question": "读一读：Mike is taller than before. Last weekend he cleaned his room. 迈克上周末做什么？",
-      "answer": "打扫房间"
+      "question": "读一读毕业留言：I am 15 cm taller and much stronger than I was in Grade 1. 这句话用了什么语法结构来描述成长变化？",
+      "answer": "形容词比较级与 than"
     },
     "external": false,
     "subject": "english",
     "standards": [
       {
-        "id": "ces-2022:2.RW.01",
+        "id": "ces-2022:2.RW.02",
         "confidence": "inferred",
-        "note": "依据 dzkbw peps6x（现行六下）Unit2 Last weekend / Recycle 补点，待核。"
+        "note": "人教 PEP 六下新版（英文单元原名待原书核对），依据流出目录与词表交叉新建，待原书核对。"
       }
     ]
   },
@@ -93978,7 +94378,7 @@
     "semester": "上",
     "chapter": "九年级上册 第4章 生命的起源与进化",
     "type": "conceptual",
-    "description": "知道 DNA 是主要的遗传物质，知道 DNA、基因和染色体的关系，知道基因控制生物的性状，知道性状还受环境影响。",
+    "description": "知道 DNA 是主要的遗传物质，知道 DNA 分子呈双螺旋结构，知道 DNA、基因和染色体的关系，知道基因控制生物的性状，知道性状还受环境影响。",
     "mastery_criteria": [
       "能说出生物的主要特征或生命活动",
       "能把特征和生活环境、功能联系起来"
@@ -94032,7 +94432,7 @@
     "semester": "上",
     "chapter": "九年级上册 第4章 生命的起源与进化",
     "type": "application",
-    "description": "知道变异分为可遗传变异和不可遗传变异，知道遗传变异在育种中的应用，知道近亲结婚的危害和优生优育。",
+    "description": "知道变异分为可遗传变异和不可遗传变异，知道遗传变异在育种中的应用，知道常见遗传病及近亲结婚的危害和优生优育，了解基因工程、转基因技术和克隆。",
     "mastery_criteria": [
       "能说出生物的主要特征或生命活动",
       "能把特征和生活环境、功能联系起来"
@@ -94111,190 +94511,299 @@
     ]
   },
   {
-    "id": "cns_j122",
-    "name": "现代宇宙学说",
-    "domain": "地球与宇宙科学",
+    "id": "cns_j144",
+    "name": "金属材料",
+    "domain": "物质科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
+    "chapter": "九年级下册 第1章 材料及其利用",
     "type": "conceptual",
-    "description": "知道哈勃发现星系都在远离我们、距离越远退行速度越快，说明宇宙在膨胀，知道大爆炸宇宙论认为宇宙起源于约138亿年前高温高密度的「原始火球」并膨胀至今，了解该学说尚未解决的问题。（本点只含现代宇宙学说；古代宇宙观、地心说和日心说见「人类对宇宙的探索」。）",
+    "description": "知道金属的共同物理性质和常见金属的特性与用途，知道合金的定义和常见合金的性能，知道金属回收的意义。",
     "mastery_criteria": [
-      "能描述地球或天体的基本特征和变化",
-      "能用模型或观测记录解释简单现象"
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
     ],
     "diagnostic_question": {
-      "question": "目前被广泛接受的宇宙起源学说是？",
-      "answer": "大爆炸宇宙论"
+      "question": "多数金属共有的物理性质是？",
+      "answer": "有金属光泽，能导电、导热，有延展性"
     },
     "external": false,
     "subject": "science",
     "standards": [
       {
-        "id": "css-2022:4.DQ.03",
+        "id": "css-2022:4.WZ.02",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
   {
-    "id": "cns_j123",
-    "name": "太阳系的形成",
-    "domain": "地球与宇宙科学",
+    "id": "cns_j145",
+    "name": "金属的化学性质与活动性",
+    "domain": "物质科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
-    "type": "conceptual",
-    "description": "知道太阳系由一团星云（星际气体和尘埃）在引力作用下收缩形成的观点，知道中心形成原始太阳、盘内物质聚集形成行星的大致过程。",
+    "chapter": "九年级下册 第1章 材料及其利用",
+    "type": "reasoning",
+    "description": "知道金属与氧气、酸、盐溶液的反应，知道金属活动性顺序及其应用，能用置换反应解释常见现象。",
     "mastery_criteria": [
-      "能描述地球或天体的基本特征和变化",
-      "能用模型或观测记录解释简单现象"
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
     ],
     "diagnostic_question": {
-      "question": "关于太阳系的形成，目前较普遍接受的观点是？",
-      "answer": "太阳系由一团星云（星际气体和尘埃）在引力作用下收缩形成"
+      "question": "铝在空气中不易继续被腐蚀，主要因为？",
+      "answer": "表面生成致密的氧化膜"
     },
     "external": false,
     "subject": "science",
     "standards": [
       {
-        "id": "css-2022:4.DQ.03",
+        "id": "css-2022:4.WZ.28",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
   {
-    "id": "cns_j124",
-    "name": "恒星的演化",
-    "domain": "地球与宇宙科学",
+    "id": "cns_j146",
+    "name": "金属的冶炼、锈蚀防护与回收",
+    "domain": "物质科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
-    "type": "conceptual",
-    "description": "知道恒星靠内部的核聚变长期发光发热，知道恒星有诞生、稳定发光、膨胀为红巨星和衰亡的过程，知道质量不同的恒星最终演化为白矮星、中子星或黑洞。",
-    "mastery_criteria": [
-      "能描述地球或天体的基本特征和变化",
-      "能用模型或观测记录解释简单现象"
-    ],
-    "diagnostic_question": {
-      "question": "恒星能够长期发光发热，主要是因为其内部发生了？",
-      "answer": "核聚变反应"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": [
-      {
-        "id": "css-2022:4.DQ.03",
-        "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      }
-    ]
-  },
-  {
-    "id": "cns_j125",
-    "name": "地球的演化与地质年代",
-    "domain": "地球与宇宙科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
-    "type": "conceptual",
-    "description": "知道地球约在 46 亿年前形成，知道地球内部物质分异形成地壳、地幔和地核，以及地表冷却后形成原始大气和海洋的大致过程，知道元古代、古生代、中生代、新生代的大致时间和各时期地貌与生物的主要变化。（本点只含地球的演化与地质年代；生命起源见「生命的起源」。）",
-    "mastery_criteria": [
-      "能描述地球或天体的基本特征和变化",
-      "能用模型或观测记录解释简单现象"
-    ],
-    "diagnostic_question": {
-      "question": "科学家估计，地球大约形成于？",
-      "answer": "46 亿年前"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": []
-  },
-  {
-    "id": "cns_j126",
-    "name": "人类的起源与进化",
-    "domain": "生命科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
-    "type": "conceptual",
-    "description": "知道人类和现代类人猿由共同的祖先古猿进化而来，知道人类进化大致经历南方古猿、直立人、智人三个阶段，知道南方古猿能直立行走、直立人能制造和使用工具。（本点只含人类的起源与进化；化石证据、自然选择见「进化的证据」「自然选择与生物进化」。）",
-    "mastery_criteria": [
-      "能说出生物的主要特征或生命活动",
-      "能把特征和生活环境、功能联系起来"
-    ],
-    "diagnostic_question": {
-      "question": "人类和现代类人猿的共同祖先是？",
-      "answer": "古猿"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": [
-      {
-        "id": "css-2022:4.SM.23",
-        "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      }
-    ]
-  },
-  {
-    "id": "cns_j127",
-    "name": "DNA的结构与遗传病",
-    "domain": "生命科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
-    "type": "conceptual",
-    "description": "知道 DNA 分子呈双螺旋结构，知道脱氧核糖、磷酸和碱基组成脱氧核苷酸，知道遗传病由 DNA、基因或染色体发生变化引起，知道近亲结婚使遗传病发病率升高。（本点只含 DNA 的结构与遗传病；基因、染色体和遗传变异现象见「遗传物质与基因」。）",
-    "mastery_criteria": [
-      "能说出生物的主要特征或生命活动",
-      "能把特征和生活环境、功能联系起来"
-    ],
-    "diagnostic_question": {
-      "question": "DNA 分子的空间结构呈？",
-      "answer": "双螺旋"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": [
-      {
-        "id": "css-2022:4.SM.22",
-        "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      }
-    ]
-  },
-  {
-    "id": "cns_j128",
-    "name": "克隆与转基因技术",
-    "domain": "生命科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第1章 演化的自然",
+    "chapter": "九年级下册 第1章 材料及其利用",
     "type": "application",
-    "description": "知道克隆能使所需要的基因稳定地传给后代，了解克隆动物和克隆植物的实例，知道转基因技术（基因工程）是按人的意愿重新组合基因、使生物获得新性状，了解其在医药和农业中的应用及可能存在的未预料风险。",
+    "description": "知道用一氧化碳还原氧化铁炼铁的原理，知道铁生锈的条件和防锈方法，知道废旧金属回收的意义。",
     "mastery_criteria": [
-      "能说出生物的主要特征或生命活动",
-      "能把特征和生活环境、功能联系起来"
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
     ],
     "diagnostic_question": {
-      "question": "克隆技术与选择育种相比，突出的优点是？",
-      "answer": "能使所需要的基因稳定地传给后代"
+      "question": "铁制品生锈需要的主要条件是？",
+      "answer": "同时接触空气（氧气）和水"
     },
     "external": false,
     "subject": "science",
     "standards": [
       {
-        "id": "css-2022:4.SM.22",
+        "id": "css-2022:4.WZ.28",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      },
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j147",
+    "name": "物质的分类",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 材料及其利用",
+    "type": "conceptual",
+    "description": "知道纯净物与混合物、单质与化合物、氧化物、酸、碱、盐的分类，能对常见物质进行分类。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列物质中，属于纯净物的是？",
+      "answer": "蒸馏水"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
       {
-        "id": "css-2022:4.SM.07",
+        "id": "css-2022:4.WZ.02",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j148",
+    "name": "物质的转化",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 材料及其利用",
+    "type": "reasoning",
+    "description": "知道单质、氧化物、酸、碱、盐之间的转化规律，知道复分解反应发生的条件，能设计常见物质的转化路线。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列反应中，属于复分解反应的是？",
+      "answer": "盐酸与氢氧化钠溶液反应生成氯化钠和水"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.28",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j149",
+    "name": "有机材料及其应用",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第1章 材料及其利用",
+    "type": "application",
+    "description": "知道简单有机物（如甲烷、乙醇）的特点，知道塑料、合成纤维、合成橡胶等有机合成材料的性能与用途，知道白色污染的危害与防治。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列物质中，属于有机物的是？",
+      "answer": "甲烷"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.02",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j150",
+    "name": "杠杆",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 机械与动力工程",
+    "type": "reasoning",
+    "description": "知道杠杆的支点、动力、阻力、动力臂和阻力臂，理解杠杆平衡条件，能区分省力杠杆、费力杠杆和等臂杠杆。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "下列工具中属于费力杠杆的是哪一个？",
+      "answer": "钓鱼竿"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.30",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j151",
+    "name": "滑轮、轮轴与斜面",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 机械与动力工程",
+    "type": "reasoning",
+    "description": "知道定滑轮、动滑轮和滑轮组的特点，知道轮轴和斜面是简单机械，能计算滑轮组的拉力和绳端移动距离。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "旗杆顶部的滑轮是定滑轮，它的作用是？",
+      "answer": "改变拉力的方向"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.30",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j152",
+    "name": "机械效率",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 机械与动力工程",
+    "type": "reasoning",
+    "description": "知道有用功、额外功和总功，理解机械效率的含义，能计算简单机械的机械效率，知道提高机械效率的方法。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "使用任何机械时，机械效率总是怎样？",
+      "answer": "小于 1（100%）"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.31",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j153",
+    "name": "动力机械",
+    "domain": "物质科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 机械与动力工程",
+    "type": "conceptual",
+    "description": "知道内燃机的工作过程和能量转化，知道热机效率的含义，了解电动机等动力机械的应用。",
+    "mastery_criteria": [
+      "能说出物体或现象的主要特征",
+      "能用观察或实验的结果解释简单现象"
+    ],
+    "diagnostic_question": {
+      "question": "汽油机的哪个冲程把内能转化为机械能？",
+      "answer": "做功冲程"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.WZ.32",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j154",
+    "name": "交通与运输工程",
+    "domain": "技术与工程",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第2章 机械与动力工程",
+    "type": "application",
+    "description": "了解交通工具的发展和交通运输工程的作用，知道现代交通追求低能耗、低污染，能举例说明工程技术对交通的改进。",
+    "mastery_criteria": [
+      "能说出工具、结构或作品要解决的问题",
+      "能按设计、制作、测试、改进的顺序完成任务"
+    ],
+    "diagnostic_question": {
+      "question": "下列交通工具中，出现最早的是？",
+      "answer": "马车"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.JG.02",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94304,7 +94813,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第2章 生物与环境",
+    "chapter": "九年级下册 第3章 生态系统的结构与稳定",
     "type": "conceptual",
     "description": "知道影响生物生活的环境因素包括非生物因素（光、温度、水、空气等）和生物因素，知道生物既能适应环境，也能影响环境。",
     "mastery_criteria": [
@@ -94325,7 +94834,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第2章 生物与环境",
+    "chapter": "九年级下册 第3章 生态系统的结构与稳定",
     "type": "conceptual",
     "description": "知道种群是生活在同一地点的同种生物的全部个体，知道种群密度、年龄结构、性别比例、出生率和死亡率等种群特征，知道出生率、死亡率、迁入和迁出影响种群数量。",
     "mastery_criteria": [
@@ -94346,7 +94855,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第2章 生物与环境",
+    "chapter": "九年级下册 第3章 生态系统的结构与稳定",
     "type": "conceptual",
     "description": "知道群落是一定区域内各种生物种群的集合，知道群落中生物之间有捕食、竞争、互利共生、寄生等关系，知道群落的垂直结构及其意义。",
     "mastery_criteria": [
@@ -94367,7 +94876,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第2章 生物与环境",
+    "chapter": "九年级下册 第3章 生态系统的结构与稳定",
     "type": "conceptual",
     "description": "知道生态系统由非生物成分和生产者、消费者、分解者组成，能写出食物链，知道食物网中各营养级的关系，知道有毒物质沿食物链富集。",
     "mastery_criteria": [
@@ -94384,7 +94893,7 @@
       {
         "id": "css-2022:4.SM.25",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94394,7 +94903,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第2章 生物与环境",
+    "chapter": "九年级下册 第3章 生态系统的结构与稳定",
     "type": "reasoning",
     "description": "知道生态系统的能量最终来自太阳能，沿食物链单向流动、逐级递减，知道碳等物质在生物与无机环境之间循环往复。",
     "mastery_criteria": [
@@ -94411,7 +94920,7 @@
       {
         "id": "css-2022:4.SM.25",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94421,7 +94930,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第2章 生物与环境",
+    "chapter": "九年级下册 第3章 生态系统的结构与稳定",
     "type": "reasoning",
     "description": "知道生态系统具有一定的自我调节能力，知道生态平衡的含义，知道自我调节能力有限以及人类活动对生态平衡的影响。",
     "mastery_criteria": [
@@ -94438,34 +94947,7 @@
       {
         "id": "css-2022:4.SM.25",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      }
-    ]
-  },
-  {
-    "id": "cns_j135",
-    "name": "健康的含义与影响因素",
-    "domain": "生命科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第3章 人的健康",
-    "type": "conceptual",
-    "description": "知道健康是身体、心理和社会适应等方面的良好状态，不仅仅是没有疾病，知道遗传、环境和生活方式等因素都会影响健康。",
-    "mastery_criteria": [
-      "能说出生物的主要特征或生命活动",
-      "能把特征和生活环境、功能联系起来"
-    ],
-    "diagnostic_question": {
-      "question": "关于健康，下列说法正确的是？",
-      "answer": "健康是身体、心理和社会适应方面的良好状态，而不仅是没有疾病"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": [
-      {
-        "id": "css-2022:4.SM.26",
-        "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94475,7 +94957,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第3章 人的健康",
+    "chapter": "九年级下册 第4章 健康地生活",
     "type": "application",
     "description": "知道传染病由病原体引起，具有传染性和流行性，知道传染病流行的三个环节（传染源、传播途径、易感人群）和相应的预防措施。",
     "mastery_criteria": [
@@ -94492,61 +94974,7 @@
       {
         "id": "css-2022:4.SM.28",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      }
-    ]
-  },
-  {
-    "id": "cns_j137",
-    "name": "人体的三道防线",
-    "domain": "生命科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第3章 人的健康",
-    "type": "conceptual",
-    "description": "知道皮肤和黏膜是第一道防线，体液中的杀菌物质和吞噬细胞是第二道防线，免疫器官和免疫细胞是第三道防线，知道非特异性免疫和特异性免疫。",
-    "mastery_criteria": [
-      "能说出生物的主要特征或生命活动",
-      "能把特征和生活环境、功能联系起来"
-    ],
-    "diagnostic_question": {
-      "question": "皮肤和黏膜阻挡病原体，属于？",
-      "answer": "第一道防线"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": [
-      {
-        "id": "css-2022:4.SM.29",
-        "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
-      }
-    ]
-  },
-  {
-    "id": "cns_j138",
-    "name": "特异性免疫与免疫接种",
-    "domain": "生命科学",
-    "grade": 9,
-    "semester": "下",
-    "chapter": "九年级下册 第3章 人的健康",
-    "type": "application",
-    "description": "知道抗原和抗体的概念，知道特异性免疫的特点，知道接种疫苗预防传染病的原理，知道计划免疫。",
-    "mastery_criteria": [
-      "能说出生物的主要特征或生命活动",
-      "能把特征和生活环境、功能联系起来"
-    ],
-    "diagnostic_question": {
-      "question": "接种疫苗后产生抗体，这种免疫是？",
-      "answer": "特异性免疫"
-    },
-    "external": false,
-    "subject": "science",
-    "standards": [
-      {
-        "id": "css-2022:4.SM.29",
-        "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94556,7 +94984,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第3章 人的健康",
+    "chapter": "九年级下册 第4章 健康地生活",
     "type": "conceptual",
     "description": "知道心血管疾病、恶性肿瘤、糖尿病等常见非传染性疾病的特点，知道这类疾病与遗传、生活方式和环境有关，知道基本的预防措施。",
     "mastery_criteria": [
@@ -94573,7 +95001,115 @@
       {
         "id": "css-2022:4.SM.27",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j137",
+    "name": "人体的三道防线",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 健康地生活",
+    "type": "conceptual",
+    "description": "知道皮肤和黏膜是第一道防线，体液中的杀菌物质和吞噬细胞是第二道防线，免疫器官和免疫细胞是第三道防线，知道非特异性免疫和特异性免疫。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "皮肤和黏膜阻挡病原体，属于？",
+      "answer": "第一道防线"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.29",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j138",
+    "name": "特异性免疫与免疫接种",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 健康地生活",
+    "type": "application",
+    "description": "知道抗原和抗体的概念，知道特异性免疫的特点，知道接种疫苗预防传染病的原理，知道计划免疫。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "接种疫苗后产生抗体，这种免疫是？",
+      "answer": "特异性免疫"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.29",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j155",
+    "name": "安全用药和急救",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 健康地生活",
+    "type": "application",
+    "description": "知道处方药与非处方药的区别和安全用药的常识，知道常见急救方法，如止血、煤气中毒的处置。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "非处方药的英文简称是？",
+      "answer": "OTC"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.26",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
+      }
+    ]
+  },
+  {
+    "id": "cns_j135",
+    "name": "健康的含义与影响因素",
+    "domain": "生命科学",
+    "grade": 9,
+    "semester": "下",
+    "chapter": "九年级下册 第4章 健康地生活",
+    "type": "conceptual",
+    "description": "知道健康是身体、心理和社会适应等方面的良好状态，不仅仅是没有疾病，知道遗传、环境和生活方式等因素都会影响健康。",
+    "mastery_criteria": [
+      "能说出生物的主要特征或生命活动",
+      "能把特征和生活环境、功能联系起来"
+    ],
+    "diagnostic_question": {
+      "question": "关于健康，下列说法正确的是？",
+      "answer": "健康是身体、心理和社会适应方面的良好状态，而不仅是没有疾病"
+    },
+    "external": false,
+    "subject": "science",
+    "standards": [
+      {
+        "id": "css-2022:4.SM.26",
+        "confidence": "inferred",
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94583,7 +95119,7 @@
     "domain": "生命科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第3章 人的健康",
+    "chapter": "九年级下册 第4章 健康地生活",
     "type": "application",
     "description": "知道均衡营养、坚持锻炼、规律作息的意义，知道吸烟、酗酒、吸毒对人体的危害，能选择有利于健康的生活方式。",
     "mastery_criteria": [
@@ -94600,7 +95136,7 @@
       {
         "id": "css-2022:4.SM.26",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94610,9 +95146,9 @@
     "domain": "地球与宇宙科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第4章 可持续发展",
+    "chapter": "九年级下册 第5章 人与自然和谐共生",
     "type": "conceptual",
-    "description": "知道世界人口的增长趋势，知道自然环境的人口承载量，能说明人口增长对资源和环境造成的压力。（本点只含人口增长与环境压力；土壤污染、水土流失、温室效应、生物多样性见相应已有知识点。）",
+    "description": "知道世界人口的增长趋势，知道自然环境的人口承载量，能说明人口增长对资源和环境造成的压力，知道合理利用和保护自然资源。（本点只含人口增长与环境压力；土壤污染、水土流失、温室效应、生物多样性见相应已有知识点。）",
     "mastery_criteria": [
       "能描述地球或天体的基本特征和变化",
       "能用模型或观测记录解释简单现象"
@@ -94627,7 +95163,7 @@
       {
         "id": "css-2022:4.DQ.15",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94637,7 +95173,7 @@
     "domain": "地球与宇宙科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第4章 可持续发展",
+    "chapter": "九年级下册 第5章 人与自然和谐共生",
     "type": "application",
     "description": "知道碳排放与化石能源使用的关系，知道过量碳排放会加剧温室效应，能列举低碳生活的做法。（本点只含碳排放与低碳做法；大气与气候的演变见「大气与气候的演变」。）",
     "mastery_criteria": [
@@ -94654,7 +95190,7 @@
       {
         "id": "css-2022:4.DQ.14",
         "confidence": "inferred",
-        "note": "浙教版 2013 旧版该节的常见教学内容；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文（旧版九下，新版未上平台）。条目是公开转述，不是逐页核对的原文。"
+        "note": "浙教版九年级下册新版该节的常见教学内容；目录据 2026-2027 学年教学资源多家交叉整理，国家平台原书尚未上架、待原书核对；课标对应按节名和 2022 课标 7~9 学段内容要求推断，未读到节内正文。条目是公开转述，不是逐页核对的原文。"
       }
     ]
   },
@@ -94664,9 +95200,9 @@
     "domain": "地球与宇宙科学",
     "grade": 9,
     "semester": "下",
-    "chapter": "九年级下册 第4章 可持续发展",
+    "chapter": "九年级下册 第5章 人与自然和谐共生",
     "type": "reasoning",
-    "description": "知道可持续发展的含义是既满足当代人的需要，又不损害后代人满足需要的能力，知道实现可持续发展的主要途径。",
+    "description": "知道可持续发展（永续发展）的含义是既满足当代人的需要，又不损害后代人满足需要的能力，知道实现可持续发展的主要途径。",
     "mastery_criteria": [
       "能描述地球或天体的基本特征和变化",
       "能用模型或观测记录解释简单现象"
@@ -120512,5 +121048,160 @@
     "subject": "coding",
     "standards": [],
     "coding_level": 10
+  },
+  {
+    "id": "cnm_p299",
+    "name": "用字母表示数量关系",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 综合与实践 用字母表示（二）",
+    "type": "conceptual",
+    "description": "能用含字母的式子表示年龄、价格、路程、图形周长等数量关系，并能代入求值或说明式子含义。",
+    "mastery_criteria": [
+      "能根据具体情境写出表示两量之间数量关系的含字母式子",
+      "能代入给定字母的值求结果，并能根据式子说出对应的数量关系"
+    ],
+    "diagnostic_question": {
+      "question": "小明今年 a 岁，爸爸比小明大 28 岁，爸爸今年多少岁？",
+      "answer": "a+28 岁"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.07",
+        "confidence": "inferred",
+        "note": "用字母表示数量关系，北师大六上第三单元用字母表示（二）对应，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p300",
+    "name": "探索规律",
+    "domain": "数与代数",
+    "grade": 6,
+    "semester": "上",
+    "chapter": "六年级上册 综合与实践 用字母表示（二）",
+    "type": "conceptual",
+    "description": "能观察数列、图形和日历中的变化规律，用含字母的式子概括第 n 项或一般关系并验证。",
+    "mastery_criteria": [
+      "能找出数列、图形排列中的变化规律",
+      "能用含字母的式子表示第 n 项或一般关系，并代入验证"
+    ],
+    "diagnostic_question": {
+      "question": "观察数列 3，5，7，9，…，第 n 项是（ ）。",
+      "answer": "2n+1"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:3.NA.07",
+        "confidence": "inferred",
+        "note": "探索规律并用字母概括，北师大六上第三单元用字母表示（二）对应，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p301",
+    "name": "观察的范围",
+    "domain": "图形与几何",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 综合与实践 我们生活的空间（二）",
+    "type": "conceptual",
+    "description": "理解观察者站的位置高低、远近不同时，视线受障碍物遮挡形成的观察范围会随之变化；能结合生活情境判断不同位置看到景物的左右顺序与遮挡关系。",
+    "mastery_criteria": [
+      "能用视线与障碍物的遮挡关系判断观察点升高、降低或靠近、远离时看到的范围变化",
+      "能结合方位判断从不同观察位置看到景物的左右顺序与遮挡关系"
+    ],
+    "diagnostic_question": {
+      "question": "小宇在楼房阳台上隔着矮墙看街对面的花坛。如果他从二楼阳台走到四楼阳台，站在同一侧往下看，他能看到花坛的范围会怎样变化？",
+      "answer": "范围变大"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:2.GG.06",
+        "confidence": "inferred",
+        "note": "观察位置高低与远近引起的范围与遮挡变化，北师大四上第四单元我们生活的空间（二）对应，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p302",
+    "name": "立体图形的截面",
+    "domain": "图形与几何",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 综合与实践 图形的奥秘",
+    "type": "conceptual",
+    "description": "了解用平面切开正方体、长方体、圆柱、球等常见立体图形后所得截面的形状，能根据切割方向判断截面可能是哪种平面图形。",
+    "mastery_criteria": [
+      "能判断球、圆柱、正方体按不同方向切开后常见截面的形状",
+      "能根据立体图形的面数判断正方体截面最多有几条边，辨别可能与不可能切出的截面形状"
+    ],
+    "diagnostic_question": {
+      "question": "用一把平直的刀沿任意方向把一个实心球一刀切开，切面（截面）的形状一定是哪种图形？",
+      "answer": "圆形"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:2.GG.06",
+        "confidence": "inferred",
+        "note": "切开常见立体图形判断截面形状，北师大四上第六单元图形的奥秘对应，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_p303",
+    "name": "正方体翻滚与立体积木搭建",
+    "domain": "图形与几何",
+    "grade": 4,
+    "semester": "上",
+    "chapter": "四年级上册 综合与实践 图形的奥秘",
+    "type": "reasoning",
+    "description": "能推理正方体沿棱连续翻滚后各面朝向或相对面点数的变化规律，并能根据从不同方向看到的形状图推算搭建立体图形所需小正方体的个数。",
+    "mastery_criteria": [
+      "能利用正方体相对面与翻滚方向推理连续翻滚后顶面或底面的朝向与点数",
+      "能根据从上面、正面、侧面看到的形状图推算搭建立体图形所需小正方体的数量或最少个数"
+    ],
+    "diagnostic_question": {
+      "question": "一个正方体木块六个面分别标有 1 到 6，且相对两面的数字之和为 7。开始时 2 朝上、3 朝右，把它向右连续翻滚两次（每次翻滚 90°），此时朝上的数字是多少？",
+      "answer": "5"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:2.GG.06",
+        "confidence": "inferred",
+        "note": "正方体翻滚朝向与按视图搭建立体图形，北师大四上第六单元图形的奥秘对应，待核。"
+      }
+    ]
+  },
+  {
+    "id": "cnm_316",
+    "name": "认识特殊平行四边形",
+    "domain": "图形与几何",
+    "grade": 8,
+    "semester": "下",
+    "chapter": "八下 第二十一章 四边形 21.3",
+    "type": "conceptual",
+    "description": "理解菱形、矩形、正方形作为特殊平行四边形的定义，明确平行四边形、矩形、菱形、正方形之间的从属与包含关系。",
+    "mastery_criteria": [
+      "能说出菱形、矩形、正方形在平行四边形基础上附加的边或角定义条件",
+      "能辨别平行四边形、矩形、菱形、正方形之间的包含与并列关系"
+    ],
+    "diagnostic_question": {
+      "question": "在平行四边形的基础上，仅增加「有一组邻边相等」这一条件，得到的特殊平行四边形一定是哪种图形？",
+      "answer": "菱形"
+    },
+    "external": false,
+    "standards": [
+      {
+        "id": "cms-2022:4.GG.40",
+        "confidence": "exact"
+      }
+    ]
   }
 ]
