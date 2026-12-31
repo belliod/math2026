@@ -1,0 +1,46 @@
+name: regenerate-kp-pages
+
+# data/ 更新后重新生成知识点静态页（/kp/），并回写仓库，
+# 让 Cloudflare Pages 的重新部署带上最新的知识点索引。
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'scripts/gen-kp-pages.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regenerate-kp-pages
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 生成知识点静态页
+        run: |
+          rm -rf kp sitemap.xml robots.txt
+          node scripts/gen-kp-pages.mjs --out .
+
+      - name: 提交生成结果
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add kp sitemap.xml robots.txt
+          if git diff --cached --quiet; then
+            echo '生成结果与仓库一致，无需提交'
+            exit 0
+          fi
+          git commit -m 'chore: 重新生成知识点静态页'
+          git pull --rebase origin main
+          git push
