@@ -13,8 +13,8 @@
  *      检查局部图、无横向溢出、无外网脚本/样式/字体/图片请求，并截 06–16；
  *   4) 知识图谱「全部」祖先（cnm_234：默认按年级收起，再展开并对准当前点）、375 宽长名称（cnm_124）
  *      以及 375 宽诊断路径图，截 17–20。
- *      首页儿童智商测试卡片截 36，诊断结果页底部入口截 37。
- *      全站顶部横幅：1280 首页顶部截 41-top-banner.png，375 截 42-top-banner-375.png。
+ *      顶部横幅、首页智商测试卡片、诊断结果页底部入口已全部移除（2026-12-31）：
+ *      断言改为「已移除」，对应截图 36 / 37 / 41 / 42 不再生成。
  *      诊断分享图：数学（五年级上册）存 38-share-math.png，英语（现在进行时）存 39-share-en.png，
  *      375 宽弹层存 40-share-modal-375.png，并用 jsQR 解码图中二维码。
  *      小学英语图谱与四年级上册诊断截 32–35。初中英语「现在完成时」截 43–44，
@@ -398,7 +398,7 @@ async function main() {
     };
     const checkBanner = async (label) => {
       const banner = await evalJs(TOP_BANNER_EXPR);
-      check(banner === 'ok', label + ' 顶部横幅（' + banner + '）');
+      check(banner === 'missing', label + ' 无顶部横幅（' + banner + '）');
     };
     const NODE_METRICS_JS = `
       let tall = 0, spill = 0, uncut = 0, overlap = 0, primary = 0, junior = 0, senior = 0, grades = 0;
@@ -612,8 +612,7 @@ async function main() {
     check(await exists('#shaky details.topic') && await exists('#path .tag.shaky'), '「不稳」的点单独列出，并出现在学习路径里');
     await shot('03-result.png');
     const iqResult = await evalJs(IQ_RESULT_EXPR);
-    check(iqResult === 'ok', '诊断结果页底部有儿童智商测试入口（' + iqResult + '）');
-    await shot('37-result-iq.png', '#iq-line', 160);
+    check(iqResult === 'missing', '诊断结果页底部无儿童智商测试入口（' + iqResult + '）');
     await checkPathGraph('演示结果页');
     // 路径图单独存一张便于检查
     await shot('04-graph.png', '#graph', 720);
@@ -632,12 +631,10 @@ async function main() {
     check(!(await evalJs('document.body.innerText')).includes('未经教师审核') && !(await evalJs('document.title')).includes('草稿'), '页脚不含初稿声明，标题不含「草稿」');
     check((await evalJs('document.querySelector("a.grade-card").getAttribute("href")')) === 'explore/?grade=1', '一年级卡片指向知识图谱');
     const iqHome = await evalJs(IQ_HOME_EXPR);
-    check(iqHome === 'ok', '首页儿童智商测试卡片（' + iqHome + '）');
+    check(iqHome === 'missing', '首页无儿童智商测试卡片（' + iqHome + '）');
     await checkBanner('首页 1280');
     await checkPage('首页 1280');
     await shot('06-home.png', null, 1900);
-    await shot('36-home-iq.png', 'a.iq-card', 280);
-    await shot('41-top-banner.png', null, 280);
 
     const checkExplore = async (id, expect) => {
       await goto(BASE + '/explore/#' + encodeURIComponent(id));
@@ -717,11 +714,10 @@ async function main() {
     await setView(375, 812);
     await goto(BASE + '/');
     await waitFor(() => evalJs('document.getElementById("n-topics") && document.getElementById("n-topics").textContent === ' + JSON.stringify(N_TOPICS)), '首页 375');
-    check((await evalJs(IQ_HOME_EXPR)) === 'ok', '375 首页儿童智商测试卡片');
+    check((await evalJs(IQ_HOME_EXPR)) === 'missing', '375 首页无儿童智商测试卡片');
     await checkBanner('首页 375');
     await checkPage('首页 375');
     await shot('10-home-375.png', null, 2900);
-    await shot('42-top-banner-375.png', null, 420);
     await checkExplore('cnm_221', { title: '配方法', idCode: 'cnm_221', diag: 'cnm_221' });
     await checkBanner('图谱 375');
     await shot('11-explore-221-375.png', null, 1100);
@@ -741,7 +737,7 @@ async function main() {
     await shot('19-longname-375.png', '.graph-pane', 760);
     await goto(BASE + '/diagnose/?target=cnm_221&demo=1');
     await waitFor(() => exists('#summary'), '诊断结果页 375');
-    check((await evalJs(IQ_RESULT_EXPR)) === 'ok', '375 诊断结果页底部有儿童智商测试入口');
+    check((await evalJs(IQ_RESULT_EXPR)) === 'missing', '375 诊断结果页底部无儿童智商测试入口');
     await checkBanner('诊断结果 375');
     await checkPathGraph('375 结果页');
     const choiceH = await evalJs('(() => { const b = document.querySelector("button"); return b ? b.getBoundingClientRect().height : 0; })()');
@@ -846,7 +842,7 @@ async function main() {
     await goto(BASE + '/diagnose/?subject=english&grade=' + encodeURIComponent('四上') + '&demo=1&limit=12');
     await waitFor(() => exists('#chapters'), '四年级上册英语整体诊断', 20000);
     check((await evalJs('document.querySelector("#summary h2").textContent')).indexOf('四年级上册') >= 0, '四年级上册英语整体诊断标题');
-    check((await evalJs(IQ_RESULT_EXPR)) === 'ok', '英语诊断结果页也有儿童智商测试入口');
+    check((await evalJs(IQ_RESULT_EXPR)) === 'missing', '英语诊断结果页也无儿童智商测试入口');
     await checkBanner('英语诊断 1280');
     check(await exists('#chapters .chap-sum'), '四年级上册英语整体诊断有按章汇总');
     check((await evalJs('document.body.innerText')).indexOf('配方法') < 0, '英语整册诊断不混入数学知识点');
@@ -882,7 +878,7 @@ async function main() {
     await goto(BASE + '/diagnose/?subject=english&grade=' + encodeURIComponent('八上') + '&demo=1&limit=12');
     await waitFor(() => exists('#chapters'), '八年级上册英语整体诊断', 20000);
     check((await evalJs('document.querySelector("#summary h2").textContent')).indexOf('八年级上册') >= 0, '八年级上册英语整体诊断标题');
-    check((await evalJs(IQ_RESULT_EXPR)) === 'ok', '初中英语诊断结果页也有儿童智商测试入口');
+    check((await evalJs(IQ_RESULT_EXPR)) === 'missing', '初中英语诊断结果页也无儿童智商测试入口');
     await checkBanner('初中英语诊断 1280');
     check(await exists('#chapters .chap-sum'), '八年级上册英语整体诊断有按章汇总');
     check((await evalJs('document.body.innerText')).indexOf('配方法') < 0, '初中英语整册诊断不混入数学知识点');
