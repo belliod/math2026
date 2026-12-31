@@ -319,11 +319,11 @@ function main() {
     ...SUBJECTS.map(([k]) => [ORIGIN + '/kp/' + k, '0.9']),
     ...topics.map((t) => [kpUrl(t.id), '0.8'])
   ];
-  const skipped = [];
-  if (fs.existsSync(path.join(ROOT, 'sitemap.xml'))) skipped.push('sitemap.xml');
-  else write(path.join(out, 'sitemap.xml'), sitemapXml(entries));
-  if (fs.existsSync(path.join(ROOT, 'robots.txt'))) skipped.push('robots.txt');
-  else write(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+  /* sitemap.xml / robots.txt 始终生成到输出目录：仓库根目录若已有同名文件，
+     部署脚本会用根目录版本覆盖（两者内容一致），这样本地生成、CI 重跑、
+     单元测试都拿到同一份产物。 */
+  write(path.join(out, 'sitemap.xml'), sitemapXml(entries));
+  write(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   const withPre = [...pre.keys()].length;
   const withPost = [...post.keys()].length;
@@ -331,7 +331,6 @@ function main() {
   console.log('各学科：' + SUBJECTS.map(([k, n]) => `${n} ${counts[k]}`).join('、'));
   console.log(`先修边：${edges}/${deps.length} 条已索引；有先修的知识点 ${withPre}，有后续的知识点 ${withPost}`);
   console.log(`学科索引页：${SUBJECTS.length}；sitemap URL：${entries.length}`);
-  if (skipped.length) console.log('仓库根目录已有，未生成：' + skipped.join('、'));
   console.log('输出目录：' + out);
 }
 
